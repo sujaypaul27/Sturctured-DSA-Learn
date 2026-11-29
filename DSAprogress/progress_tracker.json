@@ -1,6 +1,6 @@
 {
-  "total_solved": 151,
-  "last_updated": "2026-11-29T22:08:57+05:30",
+  "total_solved": 152,
+  "last_updated": "2026-11-29T22:39:52+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1360,6 +1360,15 @@
       "commit_timestamp": "2026-11-29T22:08:57+05:30",
       "commit_message": "uploaded PowerOfNumber",
       "file_path": "DSAprogress/PowerOfNumber.java"
+    },
+    {
+      "class_name": "CheckPerfectNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Check Perfect Number",
+      "date_solved": "2026-11-29",
+      "commit_timestamp": "2026-11-29T22:39:52+05:30",
+      "commit_message": "uploaded CheckPerfectNumber",
+      "file_path": "DSAprogress/CheckPerfectNumber.java"
     }
   ]
 }
