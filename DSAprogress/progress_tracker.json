@@ -1,6 +1,6 @@
 {
   "total_solved": 151,
-  "last_updated": "2026-11-29T21:08:46+05:30",
+  "last_updated": "2026-11-29T22:08:57+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1263,15 +1263,6 @@
       "file_path": "DSAprogress/PowerExponentiation.java"
     },
     {
-      "class_name": "PowerOfNumber",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Pow(x, n) - Fast Exponentiation",
-      "date_solved": "2026-11-26",
-      "commit_timestamp": "2026-11-26T22:59:51+05:30",
-      "commit_message": "uploaded PowerOfNumber",
-      "file_path": "DSAprogress/PowerOfNumber.java"
-    },
-    {
       "class_name": "FindAllDivisors",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Find All Divisors of a Number",
@@ -1360,6 +1351,15 @@
       "commit_timestamp": "2026-11-29T21:08:46+05:30",
       "commit_message": "uploaded SieveOfEratosthenes",
       "file_path": "DSAprogress/SieveOfEratosthenes.java"
+    },
+    {
+      "class_name": "PowerOfNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Fast Power - Pow(x, n)",
+      "date_solved": "2026-11-29",
+      "commit_timestamp": "2026-11-29T22:08:57+05:30",
+      "commit_message": "uploaded PowerOfNumber",
+      "file_path": "DSAprogress/PowerOfNumber.java"
     }
   ]
 }

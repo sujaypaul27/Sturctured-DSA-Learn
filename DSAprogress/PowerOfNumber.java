@@ -1,22 +1,20 @@
 public class PowerOfNumber {
     public double myPow(double x, int n) {
-        long exp = n;
-        if (exp < 0) {
-            x = 1.0 / x;
-            exp = -exp;
+        long exponent = n;
+        if (exponent < 0) {
+            x = 1 / x;
+            exponent = -exponent;
         }
 
         double result = 1.0;
         double currentProduct = x;
-
-        while (exp > 0) {
-            if ((exp & 1) == 1) {
+        while (exponent > 0) {
+            if ((exponent & 1) == 1) {
                 result *= currentProduct;
             }
             currentProduct *= currentProduct;
-            exp >>= 1;
+            exponent >>= 1;
         }
-
         return result;
     }
 }
