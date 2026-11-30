@@ -1,6 +1,6 @@
 {
-  "total_solved": 154,
-  "last_updated": "2026-11-30T21:01:55+05:30",
+  "total_solved": 155,
+  "last_updated": "2026-11-30T21:31:11+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1387,6 +1387,15 @@
       "commit_timestamp": "2026-11-30T21:01:55+05:30",
       "commit_message": "uploaded PowerOfTwo",
       "file_path": "DSAprogress/PowerOfTwo.java"
+    },
+    {
+      "class_name": "PowerOfThree",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Power of Three",
+      "date_solved": "2026-11-30",
+      "commit_timestamp": "2026-11-30T21:31:11+05:30",
+      "commit_message": "uploaded PowerOfThree",
+      "file_path": "DSAprogress/PowerOfThree.java"
     }
   ]
 }
