@@ -1,6 +1,6 @@
 {
-  "total_solved": 157,
-  "last_updated": "2026-11-30T22:39:09+05:30",
+  "total_solved": 158,
+  "last_updated": "2026-11-30T22:58:44+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1414,6 +1414,15 @@
       "commit_timestamp": "2026-11-30T22:39:09+05:30",
       "commit_message": "uploaded SquareRoot",
       "file_path": "DSAprogress/SquareRoot.java"
+    },
+    {
+      "class_name": "SumOfSquareNumbers",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sum of Square Numbers",
+      "date_solved": "2026-11-30",
+      "commit_timestamp": "2026-11-30T22:58:44+05:30",
+      "commit_message": "uploaded SumOfSquareNumbers",
+      "file_path": "DSAprogress/SumOfSquareNumbers.java"
     }
   ]
 }
