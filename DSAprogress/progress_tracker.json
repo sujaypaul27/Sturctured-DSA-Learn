@@ -1,6 +1,6 @@
 {
-  "total_solved": 158,
-  "last_updated": "2026-12-01T22:29:59+05:30",
+  "total_solved": 159,
+  "last_updated": "2026-12-01T23:03:33+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1423,6 +1423,15 @@
       "commit_timestamp": "2026-12-01T22:29:59+05:30",
       "commit_message": "uploaded SquareRoot",
       "file_path": "DSAprogress/SquareRoot.java"
+    },
+    {
+      "class_name": "ValidPerfectSquare",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Valid Perfect Square - Check if Number is Perfect Square",
+      "date_solved": "2026-12-01",
+      "commit_timestamp": "2026-12-01T23:03:33+05:30",
+      "commit_message": "uploaded ValidPerfectSquare",
+      "file_path": "DSAprogress/ValidPerfectSquare.java"
     }
   ]
 }
