@@ -1,6 +1,6 @@
 {
   "total_solved": 159,
-  "last_updated": "2026-12-01T23:24:46+05:30",
+  "last_updated": "2026-12-02T21:06:02+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1380,15 +1380,6 @@
       "file_path": "DSAprogress/SumOfSquareNumbers.java"
     },
     {
-      "class_name": "PowerOfTwo",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Power of Two - Check if Number is Power of Two",
-      "date_solved": "2026-12-01",
-      "commit_timestamp": "2026-12-01T20:46:29+05:30",
-      "commit_message": "uploaded PowerOfTwo",
-      "file_path": "DSAprogress/PowerOfTwo.java"
-    },
-    {
       "class_name": "PowerOfThree",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Power of Three - Check if Number is Power of Three",
@@ -1432,6 +1423,15 @@
       "commit_timestamp": "2026-12-01T23:24:46+05:30",
       "commit_message": "uploaded ReverseInteger",
       "file_path": "DSAprogress/ReverseInteger.java"
+    },
+    {
+      "class_name": "PowerOfTwo",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Power of Two - Check if Number is Power of Two",
+      "date_solved": "2026-12-02",
+      "commit_timestamp": "2026-12-02T21:06:02+05:30",
+      "commit_message": "uploaded PowerOfTwo",
+      "file_path": "DSAprogress/PowerOfTwo.java"
     }
   ]
 }
