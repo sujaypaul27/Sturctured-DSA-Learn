@@ -1,6 +1,6 @@
 {
-  "total_solved": 159,
-  "last_updated": "2026-12-02T22:20:52+05:30",
+  "total_solved": 160,
+  "last_updated": "2026-12-02T23:25:01+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1432,6 +1432,15 @@
       "commit_timestamp": "2026-12-02T22:20:52+05:30",
       "commit_message": "uploaded ReverseInteger",
       "file_path": "DSAprogress/ReverseInteger.java"
+    },
+    {
+      "class_name": "CountPrimes",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Count Primes using Sieve of Eratosthenes",
+      "date_solved": "2026-12-02",
+      "commit_timestamp": "2026-12-02T23:25:01+05:30",
+      "commit_message": "uploaded CountPrimes",
+      "file_path": "DSAprogress/CountPrimes.java"
     }
   ]
 }
