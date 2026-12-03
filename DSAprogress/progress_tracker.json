@@ -1,6 +1,6 @@
 {
   "total_solved": 161,
-  "last_updated": "2026-12-03T22:22:48+05:30",
+  "last_updated": "2026-12-03T23:45:46+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1299,15 +1299,6 @@
       "file_path": "DSAprogress/PrimeFactors.java"
     },
     {
-      "class_name": "ReverseIntegerNumber",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse Digits of an Integer",
-      "date_solved": "2026-11-28",
-      "commit_timestamp": "2026-11-28T23:41:42+05:30",
-      "commit_message": "uploaded ReverseIntegerNumber",
-      "file_path": "DSAprogress/ReverseIntegerNumber.java"
-    },
-    {
       "class_name": "SieveOfEratosthenes",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Count Primes Using Sieve of Eratosthenes",
@@ -1450,6 +1441,15 @@
       "commit_timestamp": "2026-12-03T22:22:48+05:30",
       "commit_message": "uploaded SumOfDigits",
       "file_path": "DSAprogress/SumOfDigits.java"
+    },
+    {
+      "class_name": "ReverseIntegerNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Digits of an Integer",
+      "date_solved": "2026-12-03",
+      "commit_timestamp": "2026-12-03T23:45:46+05:30",
+      "commit_message": "uploaded ReverseIntegerNumber",
+      "file_path": "DSAprogress/ReverseIntegerNumber.java"
     }
   ]
 }
