@@ -1,6 +1,6 @@
 {
   "total_solved": 160,
-  "last_updated": "2026-12-03T20:48:40+05:30",
+  "last_updated": "2026-12-03T21:41:57+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1407,15 +1407,6 @@
       "file_path": "DSAprogress/PowerOfTwo.java"
     },
     {
-      "class_name": "SquareRootNumber",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Square Root of a Number using Integer Arithmetic",
-      "date_solved": "2026-12-02",
-      "commit_timestamp": "2026-12-02T21:29:01+05:30",
-      "commit_message": "uploaded SquareRootNumber",
-      "file_path": "DSAprogress/SquareRootNumber.java"
-    },
-    {
       "class_name": "ReverseInteger",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Reverse Integer - Reverse Digits with Overflow Check",
@@ -1441,6 +1432,15 @@
       "commit_timestamp": "2026-12-03T20:48:40+05:30",
       "commit_message": "uploaded PowerOfANumber",
       "file_path": "DSAprogress/PowerOfANumber.java"
+    },
+    {
+      "class_name": "SquareRootNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Find Square Root of an Integer",
+      "date_solved": "2026-12-03",
+      "commit_timestamp": "2026-12-03T21:41:57+05:30",
+      "commit_message": "uploaded SquareRootNumber",
+      "file_path": "DSAprogress/SquareRootNumber.java"
     }
   ]
 }
