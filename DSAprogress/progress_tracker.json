@@ -1,6 +1,6 @@
 {
-  "total_solved": 160,
-  "last_updated": "2026-12-03T21:41:57+05:30",
+  "total_solved": 161,
+  "last_updated": "2026-12-03T22:22:48+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1441,6 +1441,15 @@
       "commit_timestamp": "2026-12-03T21:41:57+05:30",
       "commit_message": "uploaded SquareRootNumber",
       "file_path": "DSAprogress/SquareRootNumber.java"
+    },
+    {
+      "class_name": "SumOfDigits",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Compute Sum of Digits of a Number",
+      "date_solved": "2026-12-03",
+      "commit_timestamp": "2026-12-03T22:22:48+05:30",
+      "commit_message": "uploaded SumOfDigits",
+      "file_path": "DSAprogress/SumOfDigits.java"
     }
   ]
 }
