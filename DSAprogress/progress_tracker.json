@@ -1,6 +1,6 @@
 {
   "total_solved": 160,
-  "last_updated": "2026-12-02T23:25:01+05:30",
+  "last_updated": "2026-12-03T20:48:40+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1281,15 +1281,6 @@
       "file_path": "DSAprogress/PerfectNumberCheck.java"
     },
     {
-      "class_name": "PowerOfANumber",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Power of a Number (x^n)",
-      "date_solved": "2026-11-28",
-      "commit_timestamp": "2026-11-28T20:42:02+05:30",
-      "commit_message": "uploaded PowerOfANumber",
-      "file_path": "DSAprogress/PowerOfANumber.java"
-    },
-    {
       "class_name": "PrintAllPrimes",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Print All Prime Numbers Up To N",
@@ -1441,6 +1432,15 @@
       "commit_timestamp": "2026-12-02T23:25:01+05:30",
       "commit_message": "uploaded CountPrimes",
       "file_path": "DSAprogress/CountPrimes.java"
+    },
+    {
+      "class_name": "PowerOfANumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Calculate Power of a Number Efficiently",
+      "date_solved": "2026-12-03",
+      "commit_timestamp": "2026-12-03T20:48:40+05:30",
+      "commit_message": "uploaded PowerOfANumber",
+      "file_path": "DSAprogress/PowerOfANumber.java"
     }
   ]
 }
