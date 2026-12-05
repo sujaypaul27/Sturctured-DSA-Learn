@@ -1,6 +1,6 @@
 {
   "total_solved": 162,
-  "last_updated": "2026-12-05T22:04:19+05:30",
+  "last_updated": "2026-12-05T22:42:23+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1407,15 +1407,6 @@
       "file_path": "DSAprogress/PowerOfANumber.java"
     },
     {
-      "class_name": "SquareRootNumber",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Find Square Root of an Integer",
-      "date_solved": "2026-12-03",
-      "commit_timestamp": "2026-12-03T21:41:57+05:30",
-      "commit_message": "uploaded SquareRootNumber",
-      "file_path": "DSAprogress/SquareRootNumber.java"
-    },
-    {
       "class_name": "SumOfDigits",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Compute Sum of Digits of a Number",
@@ -1459,6 +1450,15 @@
       "commit_timestamp": "2026-12-05T22:04:19+05:30",
       "commit_message": "uploaded PrimeFactorization",
       "file_path": "DSAprogress/PrimeFactorization.java"
+    },
+    {
+      "class_name": "SquareRootNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Square Root of an Integer",
+      "date_solved": "2026-12-05",
+      "commit_timestamp": "2026-12-05T22:42:23+05:30",
+      "commit_message": "uploaded SquareRootNumber",
+      "file_path": "DSAprogress/SquareRootNumber.java"
     }
   ]
 }
