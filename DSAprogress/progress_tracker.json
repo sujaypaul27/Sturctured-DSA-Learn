@@ -1,6 +1,6 @@
 {
-  "total_solved": 162,
-  "last_updated": "2026-12-05T22:56:41+05:30",
+  "total_solved": 163,
+  "last_updated": "2026-12-05T23:35:42+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1459,6 +1459,15 @@
       "commit_timestamp": "2026-12-05T22:56:41+05:30",
       "commit_message": "uploaded RomanToInteger",
       "file_path": "DSAprogress/RomanToInteger.java"
+    },
+    {
+      "class_name": "PowXN",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Pow(x, n) - Fast Exponentiation",
+      "date_solved": "2026-12-05",
+      "commit_timestamp": "2026-12-05T23:35:42+05:30",
+      "commit_message": "uploaded PowXN",
+      "file_path": "DSAprogress/PowXN.java"
     }
   ]
 }
