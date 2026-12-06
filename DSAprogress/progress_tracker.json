@@ -1,6 +1,6 @@
 {
-  "total_solved": 163,
-  "last_updated": "2026-12-06T22:51:48+05:30",
+  "total_solved": 164,
+  "last_updated": "2026-12-06T23:39:54+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1468,6 +1468,15 @@
       "commit_timestamp": "2026-12-06T22:51:48+05:30",
       "commit_message": "uploaded TrailingZeroesInFactorial",
       "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
+    },
+    {
+      "class_name": "CheckPowerOfTwo",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Power of Two - Bitwise Check",
+      "date_solved": "2026-12-06",
+      "commit_timestamp": "2026-12-06T23:39:54+05:30",
+      "commit_message": "uploaded CheckPowerOfTwo",
+      "file_path": "DSAprogress/CheckPowerOfTwo.java"
     }
   ]
 }
