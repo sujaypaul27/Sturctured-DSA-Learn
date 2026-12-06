@@ -1,6 +1,6 @@
 {
   "total_solved": 163,
-  "last_updated": "2026-12-06T21:55:05+05:30",
+  "last_updated": "2026-12-06T22:20:12+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1272,15 +1272,6 @@
       "file_path": "DSAprogress/PrintAllPrimes.java"
     },
     {
-      "class_name": "PrimeFactors",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Prime Factors of a Number",
-      "date_solved": "2026-11-28",
-      "commit_timestamp": "2026-11-28T23:11:10+05:30",
-      "commit_message": "uploaded PrimeFactors",
-      "file_path": "DSAprogress/PrimeFactors.java"
-    },
-    {
       "class_name": "SieveOfEratosthenes",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Count Primes Using Sieve of Eratosthenes",
@@ -1468,6 +1459,15 @@
       "commit_timestamp": "2026-12-06T21:55:05+05:30",
       "commit_message": "uploaded SquareRootInteger",
       "file_path": "DSAprogress/SquareRootInteger.java"
+    },
+    {
+      "class_name": "PrimeFactors",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Prime Factors of a Given Number",
+      "date_solved": "2026-12-06",
+      "commit_timestamp": "2026-12-06T22:20:12+05:30",
+      "commit_message": "uploaded PrimeFactors",
+      "file_path": "DSAprogress/PrimeFactors.java"
     }
   ]
 }
