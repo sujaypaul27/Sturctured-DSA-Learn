@@ -1,6 +1,6 @@
 {
   "total_solved": 163,
-  "last_updated": "2026-12-06T21:12:12+05:30",
+  "last_updated": "2026-12-06T21:55:05+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -82,15 +82,6 @@
       "commit_timestamp": "2026-10-28T21:07:33+05:30",
       "commit_message": "feat: solve FibonacciNumber with test cases (Basic Math & Number Logic)",
       "file_path": "DSAprogress/FibonacciNumber.java"
-    },
-    {
-      "class_name": "SquareRootInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Square Root of an Integer - Floor Value Computation",
-      "date_solved": "2026-10-28",
-      "commit_timestamp": "2026-10-28T21:22:45+05:30",
-      "commit_message": "feat: solve SquareRootInteger using binary search (Basic Math & Number Logic)",
-      "file_path": "DSAprogress/SquareRootInteger.java"
     },
     {
       "class_name": "PerfectNumber",
@@ -1468,6 +1459,15 @@
       "commit_timestamp": "2026-12-06T21:12:12+05:30",
       "commit_message": "uploaded PowerOfNumber",
       "file_path": "DSAprogress/PowerOfNumber.java"
+    },
+    {
+      "class_name": "SquareRootInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sqrt(x) - Integer Square Root using Binary Search",
+      "date_solved": "2026-12-06",
+      "commit_timestamp": "2026-12-06T21:55:05+05:30",
+      "commit_message": "uploaded SquareRootInteger",
+      "file_path": "DSAprogress/SquareRootInteger.java"
     }
   ]
 }
