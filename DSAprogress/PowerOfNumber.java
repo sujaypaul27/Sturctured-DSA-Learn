@@ -1,19 +1,18 @@
 public class PowerOfNumber {
     public double myPow(double x, int n) {
-        long exponent = n;
-        if (exponent < 0) {
+        long exp = n;
+        if (exp < 0) {
             x = 1 / x;
-            exponent = -exponent;
+            exp = -exp;
         }
-
         double result = 1.0;
         double currentProduct = x;
-        while (exponent > 0) {
-            if ((exponent & 1) == 1) {
+        while (exp > 0) {
+            if ((exp % 2) == 1) {
                 result *= currentProduct;
             }
             currentProduct *= currentProduct;
-            exponent >>= 1;
+            exp /= 2;
         }
         return result;
     }
