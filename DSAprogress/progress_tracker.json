@@ -1,6 +1,6 @@
 {
-  "total_solved": 164,
-  "last_updated": "2026-12-07T21:29:27+05:30",
+  "total_solved": 165,
+  "last_updated": "2026-12-07T22:06:24+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1477,6 +1477,15 @@
       "commit_timestamp": "2026-12-07T21:29:27+05:30",
       "commit_message": "uploaded ReverseInteger",
       "file_path": "DSAprogress/ReverseInteger.java"
+    },
+    {
+      "class_name": "PowerFunction",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Pow(x, n) - Implement Binary Exponentiation",
+      "date_solved": "2026-12-07",
+      "commit_timestamp": "2026-12-07T22:06:24+05:30",
+      "commit_message": "uploaded PowerFunction",
+      "file_path": "DSAprogress/PowerFunction.java"
     }
   ]
 }
