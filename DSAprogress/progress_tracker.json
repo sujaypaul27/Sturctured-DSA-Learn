@@ -1,6 +1,6 @@
 {
   "total_solved": 165,
-  "last_updated": "2026-12-07T22:41:25+05:30",
+  "last_updated": "2026-12-07T23:11:45+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1434,15 +1434,6 @@
       "file_path": "DSAprogress/PrimeFactors.java"
     },
     {
-      "class_name": "TrailingZeroesInFactorial",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Factorial Trailing Zeroes",
-      "date_solved": "2026-12-06",
-      "commit_timestamp": "2026-12-06T22:51:48+05:30",
-      "commit_message": "uploaded TrailingZeroesInFactorial",
-      "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
-    },
-    {
       "class_name": "CheckPowerOfTwo",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Power of Two - Bitwise Check",
@@ -1486,6 +1477,15 @@
       "commit_timestamp": "2026-12-07T22:41:25+05:30",
       "commit_message": "uploaded SquareRootInteger",
       "file_path": "DSAprogress/SquareRootInteger.java"
+    },
+    {
+      "class_name": "TrailingZeroesInFactorial",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Count Trailing Zeroes in Factorial",
+      "date_solved": "2026-12-07",
+      "commit_timestamp": "2026-12-07T23:11:45+05:30",
+      "commit_message": "uploaded TrailingZeroesInFactorial",
+      "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
     }
   ]
 }
