@@ -1,29 +1,31 @@
+import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.List;
 
 public class SieveOfEratosthenes {
-    public int countPrimes(int n) {
-        if (n <= 2) {
-            return 0;
+    public List<Integer> sieve(int n) {
+        List<Integer> primes = new ArrayList<>();
+        if (n < 2) {
+            return primes;
         }
-        boolean[] isPrime = new boolean[n];
+        boolean[] isPrime = new boolean[n + 1];
         Arrays.fill(isPrime, true);
         isPrime[0] = false;
         isPrime[1] = false;
 
-        for (int p = 2; p * p < n; p++) {
+        for (int p = 2; p * p <= n; p++) {
             if (isPrime[p]) {
-                for (int i = p * p; i < n; i += p) {
+                for (int i = p * p; i <= n; i += p) {
                     isPrime[i] = false;
                 }
             }
         }
 
-        int count = 0;
-        for (int i = 2; i < n; i++) {
+        for (int i = 2; i <= n; i++) {
             if (isPrime[i]) {
-                count++;
+                primes.add(i);
             }
         }
-        return count;
+        return primes;
     }
 }
