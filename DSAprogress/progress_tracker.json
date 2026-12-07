@@ -1,6 +1,6 @@
 {
   "total_solved": 165,
-  "last_updated": "2026-12-07T23:11:45+05:30",
+  "last_updated": "2026-12-07T23:45:42+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1425,15 +1425,6 @@
       "file_path": "DSAprogress/PowerOfNumber.java"
     },
     {
-      "class_name": "PrimeFactors",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Prime Factors of a Given Number",
-      "date_solved": "2026-12-06",
-      "commit_timestamp": "2026-12-06T22:20:12+05:30",
-      "commit_message": "uploaded PrimeFactors",
-      "file_path": "DSAprogress/PrimeFactors.java"
-    },
-    {
       "class_name": "CheckPowerOfTwo",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Power of Two - Bitwise Check",
@@ -1486,6 +1477,15 @@
       "commit_timestamp": "2026-12-07T23:11:45+05:30",
       "commit_message": "uploaded TrailingZeroesInFactorial",
       "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
+    },
+    {
+      "class_name": "PrimeFactors",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Prime Factorization of a Number",
+      "date_solved": "2026-12-07",
+      "commit_timestamp": "2026-12-07T23:45:42+05:30",
+      "commit_message": "uploaded PrimeFactors",
+      "file_path": "DSAprogress/PrimeFactors.java"
     }
   ]
 }
