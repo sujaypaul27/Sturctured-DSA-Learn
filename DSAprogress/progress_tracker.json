@@ -1,6 +1,6 @@
 {
   "total_solved": 166,
-  "last_updated": "2026-12-08T22:16:33+05:30",
+  "last_updated": "2026-12-08T23:11:12+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1299,15 +1299,6 @@
       "file_path": "DSAprogress/SumOfSquareNumbers.java"
     },
     {
-      "class_name": "PowerOfThree",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Power of Three - Check if Number is Power of Three",
-      "date_solved": "2026-12-01",
-      "commit_timestamp": "2026-12-01T21:24:22+05:30",
-      "commit_message": "uploaded PowerOfThree",
-      "file_path": "DSAprogress/PowerOfThree.java"
-    },
-    {
       "class_name": "PowerOfFour",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Power of Four - Check if Number is Power of Four",
@@ -1495,6 +1486,15 @@
       "commit_timestamp": "2026-12-08T22:16:33+05:30",
       "commit_message": "uploaded SquareRootNumber",
       "file_path": "DSAprogress/SquareRootNumber.java"
+    },
+    {
+      "class_name": "PowerOfThree",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Power of Three - Check if Number is a Power of Three",
+      "date_solved": "2026-12-08",
+      "commit_timestamp": "2026-12-08T23:11:12+05:30",
+      "commit_message": "uploaded PowerOfThree",
+      "file_path": "DSAprogress/PowerOfThree.java"
     }
   ]
 }
