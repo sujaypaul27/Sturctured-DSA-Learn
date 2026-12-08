@@ -1,6 +1,6 @@
 {
   "total_solved": 166,
-  "last_updated": "2026-12-08T21:31:09+05:30",
+  "last_updated": "2026-12-08T22:16:33+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1389,15 +1389,6 @@
       "file_path": "DSAprogress/PrimeFactorization.java"
     },
     {
-      "class_name": "SquareRootNumber",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Square Root of an Integer",
-      "date_solved": "2026-12-05",
-      "commit_timestamp": "2026-12-05T22:42:23+05:30",
-      "commit_message": "uploaded SquareRootNumber",
-      "file_path": "DSAprogress/SquareRootNumber.java"
-    },
-    {
       "class_name": "RomanToInteger",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Roman to Integer Conversion",
@@ -1495,6 +1486,15 @@
       "commit_timestamp": "2026-12-08T21:31:09+05:30",
       "commit_message": "uploaded PalindromeNumber",
       "file_path": "DSAprogress/PalindromeNumber.java"
+    },
+    {
+      "class_name": "SquareRootNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Square Root - Compute Integer Square Root",
+      "date_solved": "2026-12-08",
+      "commit_timestamp": "2026-12-08T22:16:33+05:30",
+      "commit_message": "uploaded SquareRootNumber",
+      "file_path": "DSAprogress/SquareRootNumber.java"
     }
   ]
 }
