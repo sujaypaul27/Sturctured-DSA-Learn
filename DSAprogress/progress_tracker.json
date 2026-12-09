@@ -1,6 +1,6 @@
 {
   "total_solved": 168,
-  "last_updated": "2026-12-09T23:18:22+05:30",
+  "last_updated": "2026-12-09T23:33:35+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1371,15 +1371,6 @@
       "file_path": "DSAprogress/PrimeFactorization.java"
     },
     {
-      "class_name": "PowXN",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Pow(x, n) - Fast Exponentiation",
-      "date_solved": "2026-12-05",
-      "commit_timestamp": "2026-12-05T23:35:42+05:30",
-      "commit_message": "uploaded PowXN",
-      "file_path": "DSAprogress/PowXN.java"
-    },
-    {
       "class_name": "PowerOfNumber",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Pow(x, n) - Fast Exponentiation",
@@ -1513,6 +1504,15 @@
       "commit_timestamp": "2026-12-09T23:18:22+05:30",
       "commit_message": "uploaded PrimeFactors",
       "file_path": "DSAprogress/PrimeFactors.java"
+    },
+    {
+      "class_name": "PowXN",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Pow(x, n) - Implement Power Function",
+      "date_solved": "2026-12-09",
+      "commit_timestamp": "2026-12-09T23:33:35+05:30",
+      "commit_message": "uploaded PowXN",
+      "file_path": "DSAprogress/PowXN.java"
     }
   ]
 }
