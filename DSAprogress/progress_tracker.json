@@ -1,6 +1,6 @@
 {
   "total_solved": 168,
-  "last_updated": "2026-12-09T22:36:56+05:30",
+  "last_updated": "2026-12-09T23:18:22+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1434,15 +1434,6 @@
       "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
     },
     {
-      "class_name": "PrimeFactors",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Prime Factorization of a Number",
-      "date_solved": "2026-12-07",
-      "commit_timestamp": "2026-12-07T23:45:42+05:30",
-      "commit_message": "uploaded PrimeFactors",
-      "file_path": "DSAprogress/PrimeFactors.java"
-    },
-    {
       "class_name": "PalindromeNumber",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Palindrome Number - Check if Integer is Palindrome",
@@ -1513,6 +1504,15 @@
       "commit_timestamp": "2026-12-09T22:36:56+05:30",
       "commit_message": "uploaded SquareRoot",
       "file_path": "DSAprogress/SquareRoot.java"
+    },
+    {
+      "class_name": "PrimeFactors",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Find Prime Factorization of a Number",
+      "date_solved": "2026-12-09",
+      "commit_timestamp": "2026-12-09T23:18:22+05:30",
+      "commit_message": "uploaded PrimeFactors",
+      "file_path": "DSAprogress/PrimeFactors.java"
     }
   ]
 }
