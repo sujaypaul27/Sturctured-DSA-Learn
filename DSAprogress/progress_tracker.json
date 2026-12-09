@@ -1,6 +1,6 @@
 {
   "total_solved": 168,
-  "last_updated": "2026-12-09T21:46:47+05:30",
+  "last_updated": "2026-12-09T22:36:56+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1308,15 +1308,6 @@
       "file_path": "DSAprogress/PowerOfFour.java"
     },
     {
-      "class_name": "SquareRoot",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Square Root - Integer Square Root Calculation",
-      "date_solved": "2026-12-01",
-      "commit_timestamp": "2026-12-01T22:29:59+05:30",
-      "commit_message": "uploaded SquareRoot",
-      "file_path": "DSAprogress/SquareRoot.java"
-    },
-    {
       "class_name": "ValidPerfectSquare",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Valid Perfect Square - Check if Number is Perfect Square",
@@ -1513,6 +1504,15 @@
       "commit_timestamp": "2026-12-09T21:46:47+05:30",
       "commit_message": "uploaded RomanToInteger",
       "file_path": "DSAprogress/RomanToInteger.java"
+    },
+    {
+      "class_name": "SquareRoot",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Square Root of an Integer",
+      "date_solved": "2026-12-09",
+      "commit_timestamp": "2026-12-09T22:36:56+05:30",
+      "commit_message": "uploaded SquareRoot",
+      "file_path": "DSAprogress/SquareRoot.java"
     }
   ]
 }
