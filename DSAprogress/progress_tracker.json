@@ -1,6 +1,6 @@
 {
   "total_solved": 167,
-  "last_updated": "2026-12-08T23:46:09+05:30",
+  "last_updated": "2026-12-09T20:58:24+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1461,15 +1461,6 @@
       "file_path": "DSAprogress/PrimeFactors.java"
     },
     {
-      "class_name": "ReverseInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse Integer - Reverse Digits of a Signed 32-bit Integer",
-      "date_solved": "2026-12-08",
-      "commit_timestamp": "2026-12-08T20:53:18+05:30",
-      "commit_message": "uploaded ReverseInteger",
-      "file_path": "DSAprogress/ReverseInteger.java"
-    },
-    {
       "class_name": "PalindromeNumber",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Palindrome Number - Check if Integer is Palindrome",
@@ -1504,6 +1495,15 @@
       "commit_timestamp": "2026-12-08T23:46:09+05:30",
       "commit_message": "uploaded SelfDividingNumbers",
       "file_path": "DSAprogress/SelfDividingNumbers.java"
+    },
+    {
+      "class_name": "ReverseInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Integer",
+      "date_solved": "2026-12-09",
+      "commit_timestamp": "2026-12-09T20:58:24+05:30",
+      "commit_message": "uploaded ReverseInteger",
+      "file_path": "DSAprogress/ReverseInteger.java"
     }
   ]
 }
