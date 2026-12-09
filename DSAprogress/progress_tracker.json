@@ -1,6 +1,6 @@
 {
-  "total_solved": 167,
-  "last_updated": "2026-12-09T20:58:24+05:30",
+  "total_solved": 168,
+  "last_updated": "2026-12-09T21:24:12+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1504,6 +1504,15 @@
       "commit_timestamp": "2026-12-09T20:58:24+05:30",
       "commit_message": "uploaded ReverseInteger",
       "file_path": "DSAprogress/ReverseInteger.java"
+    },
+    {
+      "class_name": "CheckPowerOfThree",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Power of Three",
+      "date_solved": "2026-12-09",
+      "commit_timestamp": "2026-12-09T21:24:12+05:30",
+      "commit_message": "uploaded CheckPowerOfThree",
+      "file_path": "DSAprogress/CheckPowerOfThree.java"
     }
   ]
 }
