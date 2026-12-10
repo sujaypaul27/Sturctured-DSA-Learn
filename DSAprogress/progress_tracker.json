@@ -1,6 +1,6 @@
 {
   "total_solved": 168,
-  "last_updated": "2026-12-09T23:33:35+05:30",
+  "last_updated": "2026-12-10T20:47:39+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -19,15 +19,6 @@
       "commit_timestamp": "2026-10-27T21:37:43+05:30",
       "commit_message": "feat: solve CountDigits with test cases (Basic Math & Number Logic)",
       "file_path": "DSAprogress/CountDigits.java"
-    },
-    {
-      "class_name": "ReverseNumber",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse the Digits of an Integer",
-      "date_solved": "2026-10-27",
-      "commit_timestamp": "2026-10-27T22:07:25+05:30",
-      "commit_message": "feat: solve ReverseNumber with test cases (Basic Math & Number Logic)",
-      "file_path": "DSAprogress/ReverseNumber.java"
     },
     {
       "class_name": "CheckPalindromeNumber",
@@ -1513,6 +1504,15 @@
       "commit_timestamp": "2026-12-09T23:33:35+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "ReverseNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Integer",
+      "date_solved": "2026-12-10",
+      "commit_timestamp": "2026-12-10T20:47:39+05:30",
+      "commit_message": "uploaded ReverseNumber",
+      "file_path": "DSAprogress/ReverseNumber.java"
     }
   ]
 }
