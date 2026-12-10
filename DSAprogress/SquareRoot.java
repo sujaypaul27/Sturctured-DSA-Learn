@@ -1,20 +1,20 @@
 public class SquareRoot {
     public int mySqrt(int x) {
-        if (x == 0 || x == 1) {
+        if (x < 2) {
             return x;
         }
-        long low = 1;
-        long high = x;
-        long ans = 0;
-        while (low <= high) {
-            long mid = low + (high - low) / 2;
-            if (mid * mid <= x) {
+        int left = 1;
+        int right = x / 2;
+        int ans = 1;
+        while (left <= right) {
+            int mid = left + (right - left) / 2;
+            if ((long) mid * mid <= x) {
                 ans = mid;
-                low = mid + 1;
+                left = mid + 1;
             } else {
-                high = mid - 1;
+                right = mid - 1;
             }
         }
-        return (int) ans;
+        return ans;
     }
 }

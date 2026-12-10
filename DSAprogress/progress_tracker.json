@@ -1,6 +1,6 @@
 {
   "total_solved": 168,
-  "last_updated": "2026-12-10T22:41:45+05:30",
+  "last_updated": "2026-12-10T23:50:40+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1461,15 +1461,6 @@
       "file_path": "DSAprogress/CheckPowerOfThree.java"
     },
     {
-      "class_name": "SquareRoot",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Square Root of an Integer",
-      "date_solved": "2026-12-09",
-      "commit_timestamp": "2026-12-09T22:36:56+05:30",
-      "commit_message": "uploaded SquareRoot",
-      "file_path": "DSAprogress/SquareRoot.java"
-    },
-    {
       "class_name": "PowXN",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Pow(x, n) - Implement Power Function",
@@ -1513,6 +1504,15 @@
       "commit_timestamp": "2026-12-10T22:41:45+05:30",
       "commit_message": "uploaded PowerFunction",
       "file_path": "DSAprogress/PowerFunction.java"
+    },
+    {
+      "class_name": "SquareRoot",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Square Root of an Integer (Floor Value)",
+      "date_solved": "2026-12-10",
+      "commit_timestamp": "2026-12-10T23:50:40+05:30",
+      "commit_message": "uploaded SquareRoot",
+      "file_path": "DSAprogress/SquareRoot.java"
     }
   ]
 }
