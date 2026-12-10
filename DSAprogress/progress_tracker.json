@@ -1,6 +1,6 @@
 {
   "total_solved": 168,
-  "last_updated": "2026-12-10T22:01:33+05:30",
+  "last_updated": "2026-12-10T22:41:45+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1389,15 +1389,6 @@
       "file_path": "DSAprogress/SieveOfEratosthenes.java"
     },
     {
-      "class_name": "PowerFunction",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Pow(x, n) - Implement Binary Exponentiation",
-      "date_solved": "2026-12-07",
-      "commit_timestamp": "2026-12-07T22:06:24+05:30",
-      "commit_message": "uploaded PowerFunction",
-      "file_path": "DSAprogress/PowerFunction.java"
-    },
-    {
       "class_name": "SquareRootInteger",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Sqrt(x) - Compute Integer Square Root",
@@ -1513,6 +1504,15 @@
       "commit_timestamp": "2026-12-10T22:01:33+05:30",
       "commit_message": "uploaded PrimeFactors",
       "file_path": "DSAprogress/PrimeFactors.java"
+    },
+    {
+      "class_name": "PowerFunction",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Implement Pow(x, n) - Fast Exponentiation",
+      "date_solved": "2026-12-10",
+      "commit_timestamp": "2026-12-10T22:41:45+05:30",
+      "commit_message": "uploaded PowerFunction",
+      "file_path": "DSAprogress/PowerFunction.java"
     }
   ]
 }
