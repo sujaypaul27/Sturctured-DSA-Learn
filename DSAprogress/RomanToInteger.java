@@ -16,7 +16,7 @@ public class RomanToInteger {
         int n = s.length();
         for (int i = 0; i < n; i++) {
             int currentVal = map.get(s.charAt(i));
-            if (i < n - 1 && currentVal < map.get(s.charAt(i + 1))) {
+            if (i + 1 < n && currentVal < map.get(s.charAt(i + 1))) {
                 total -= currentVal;
             } else {
                 total += currentVal;
