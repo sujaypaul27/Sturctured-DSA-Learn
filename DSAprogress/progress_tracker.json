@@ -1,6 +1,6 @@
 {
   "total_solved": 170,
-  "last_updated": "2026-12-11T22:18:16+05:30",
+  "last_updated": "2026-12-11T23:10:36+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1281,15 +1281,6 @@
       "file_path": "DSAprogress/HappyNumber.java"
     },
     {
-      "class_name": "SumOfSquareNumbers",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Sum of Square Numbers",
-      "date_solved": "2026-11-30",
-      "commit_timestamp": "2026-11-30T22:58:44+05:30",
-      "commit_message": "uploaded SumOfSquareNumbers",
-      "file_path": "DSAprogress/SumOfSquareNumbers.java"
-    },
-    {
       "class_name": "ValidPerfectSquare",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Valid Perfect Square - Check if Number is Perfect Square",
@@ -1531,6 +1522,15 @@
       "commit_timestamp": "2026-12-11T22:18:16+05:30",
       "commit_message": "uploaded PowerOfFour",
       "file_path": "DSAprogress/PowerOfFour.java"
+    },
+    {
+      "class_name": "SumOfSquareNumbers",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sum of Square Numbers using Two Pointers",
+      "date_solved": "2026-12-11",
+      "commit_timestamp": "2026-12-11T23:10:36+05:30",
+      "commit_message": "uploaded SumOfSquareNumbers",
+      "file_path": "DSAprogress/SumOfSquareNumbers.java"
     }
   ]
 }
