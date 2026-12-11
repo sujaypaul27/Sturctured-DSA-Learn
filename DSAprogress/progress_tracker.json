@@ -1,6 +1,6 @@
 {
   "total_solved": 170,
-  "last_updated": "2026-12-11T23:10:36+05:30",
+  "last_updated": "2026-12-11T23:44:16+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1416,15 +1416,6 @@
       "file_path": "DSAprogress/PowerOfThree.java"
     },
     {
-      "class_name": "SelfDividingNumbers",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Self Dividing Numbers - Find All Self-Dividing Numbers in Range",
-      "date_solved": "2026-12-08",
-      "commit_timestamp": "2026-12-08T23:46:09+05:30",
-      "commit_message": "uploaded SelfDividingNumbers",
-      "file_path": "DSAprogress/SelfDividingNumbers.java"
-    },
-    {
       "class_name": "CheckPowerOfThree",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Power of Three",
@@ -1531,6 +1522,15 @@
       "commit_timestamp": "2026-12-11T23:10:36+05:30",
       "commit_message": "uploaded SumOfSquareNumbers",
       "file_path": "DSAprogress/SumOfSquareNumbers.java"
+    },
+    {
+      "class_name": "SelfDividingNumbers",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Find All Self Dividing Numbers in Range",
+      "date_solved": "2026-12-11",
+      "commit_timestamp": "2026-12-11T23:44:16+05:30",
+      "commit_message": "uploaded SelfDividingNumbers",
+      "file_path": "DSAprogress/SelfDividingNumbers.java"
     }
   ]
 }
