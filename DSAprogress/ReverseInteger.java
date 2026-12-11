@@ -1,17 +1,16 @@
+import java.util.*;
+
 public class ReverseInteger {
     public int reverse(int x) {
-        int reversed = 0;
+        long rev = 0;
         while (x != 0) {
             int pop = x % 10;
             x /= 10;
-            if (reversed > Integer.MAX_VALUE / 10 || (reversed == Integer.MAX_VALUE / 10 && pop > 7)) {
+            rev = rev * 10 + pop;
+            if (rev > Integer.MAX_VALUE || rev < Integer.MIN_VALUE) {
                 return 0;
             }
-            if (reversed < Integer.MIN_VALUE / 10 || (reversed == Integer.MIN_VALUE / 10 && pop < -8)) {
-                return 0;
-            }
-            reversed = reversed * 10 + pop;
         }
-        return reversed;
+        return (int) rev;
     }
 }
