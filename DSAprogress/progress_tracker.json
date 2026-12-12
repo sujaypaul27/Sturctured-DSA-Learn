@@ -1,6 +1,6 @@
 {
   "total_solved": 170,
-  "last_updated": "2026-12-12T21:43:16+05:30",
+  "last_updated": "2026-12-12T22:06:07+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1344,15 +1344,6 @@
       "file_path": "DSAprogress/PrimeFactorization.java"
     },
     {
-      "class_name": "PowerOfNumber",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Pow(x, n) - Fast Exponentiation",
-      "date_solved": "2026-12-06",
-      "commit_timestamp": "2026-12-06T21:12:12+05:30",
-      "commit_message": "uploaded PowerOfNumber",
-      "file_path": "DSAprogress/PowerOfNumber.java"
-    },
-    {
       "class_name": "CheckPowerOfTwo",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Power of Two - Bitwise Check",
@@ -1531,6 +1522,15 @@
       "commit_timestamp": "2026-12-12T21:43:16+05:30",
       "commit_message": "uploaded RomanToInteger",
       "file_path": "DSAprogress/RomanToInteger.java"
+    },
+    {
+      "class_name": "PowerOfNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Pow(x, n) - Implement Power Function",
+      "date_solved": "2026-12-12",
+      "commit_timestamp": "2026-12-12T22:06:07+05:30",
+      "commit_message": "uploaded PowerOfNumber",
+      "file_path": "DSAprogress/PowerOfNumber.java"
     }
   ]
 }

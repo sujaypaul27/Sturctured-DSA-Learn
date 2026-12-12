@@ -6,13 +6,12 @@ public class PowerOfNumber {
             exp = -exp;
         }
         double result = 1.0;
-        double currentProduct = x;
         while (exp > 0) {
-            if ((exp % 2) == 1) {
-                result *= currentProduct;
+            if ((exp & 1) == 1) {
+                result *= x;
             }
-            currentProduct *= currentProduct;
-            exp /= 2;
+            x *= x;
+            exp >>= 1;
         }
         return result;
     }
