@@ -1,6 +1,6 @@
 {
   "total_solved": 170,
-  "last_updated": "2026-12-11T23:44:16+05:30",
+  "last_updated": "2026-12-12T20:52:07+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1479,15 +1479,6 @@
       "file_path": "DSAprogress/SquareRoot.java"
     },
     {
-      "class_name": "ReverseInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse Integer - Reverse Digits with Overflow Check",
-      "date_solved": "2026-12-11",
-      "commit_timestamp": "2026-12-11T21:00:26+05:30",
-      "commit_message": "uploaded ReverseInteger",
-      "file_path": "DSAprogress/ReverseInteger.java"
-    },
-    {
       "class_name": "PalindromeNumberCheck",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Palindrome Number Check Without Extra Space",
@@ -1531,6 +1522,15 @@
       "commit_timestamp": "2026-12-11T23:44:16+05:30",
       "commit_message": "uploaded SelfDividingNumbers",
       "file_path": "DSAprogress/SelfDividingNumbers.java"
+    },
+    {
+      "class_name": "ReverseInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Integer",
+      "date_solved": "2026-12-12",
+      "commit_timestamp": "2026-12-12T20:52:07+05:30",
+      "commit_message": "uploaded ReverseInteger",
+      "file_path": "DSAprogress/ReverseInteger.java"
     }
   ]
 }
