@@ -1,6 +1,6 @@
 {
   "total_solved": 170,
-  "last_updated": "2026-12-12T22:49:12+05:30",
+  "last_updated": "2026-12-12T23:52:51+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1362,15 +1362,6 @@
       "file_path": "DSAprogress/SieveOfEratosthenes.java"
     },
     {
-      "class_name": "SquareRootInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Sqrt(x) - Compute Integer Square Root",
-      "date_solved": "2026-12-07",
-      "commit_timestamp": "2026-12-07T22:41:25+05:30",
-      "commit_message": "uploaded SquareRootInteger",
-      "file_path": "DSAprogress/SquareRootInteger.java"
-    },
-    {
       "class_name": "PalindromeNumber",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Palindrome Number - Check if Integer is Palindrome",
@@ -1531,6 +1522,15 @@
       "commit_timestamp": "2026-12-12T22:49:12+05:30",
       "commit_message": "uploaded TrailingZeroesInFactorial",
       "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
+    },
+    {
+      "class_name": "SquareRootInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sqrt(x) - Compute Integer Square Root",
+      "date_solved": "2026-12-12",
+      "commit_timestamp": "2026-12-12T23:52:51+05:30",
+      "commit_message": "uploaded SquareRootInteger",
+      "file_path": "DSAprogress/SquareRootInteger.java"
     }
   ]
 }
