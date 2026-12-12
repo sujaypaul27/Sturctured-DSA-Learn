@@ -12,16 +12,16 @@ public class RomanToInteger {
         map.put('D', 500);
         map.put('M', 1000);
 
-        int total = 0;
+        int result = 0;
         int n = s.length();
         for (int i = 0; i < n; i++) {
-            int currentVal = map.get(s.charAt(i));
-            if (i + 1 < n && currentVal < map.get(s.charAt(i + 1))) {
-                total -= currentVal;
+            int current = map.get(s.charAt(i));
+            if (i + 1 < n && current < map.get(s.charAt(i + 1))) {
+                result -= current;
             } else {
-                total += currentVal;
+                result += current;
             }
         }
-        return total;
+        return result;
     }
 }
