@@ -1,6 +1,6 @@
 {
-  "total_solved": 171,
-  "last_updated": "2026-12-13T22:15:37+05:30",
+  "total_solved": 172,
+  "last_updated": "2026-12-13T23:05:42+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1540,6 +1540,15 @@
       "commit_timestamp": "2026-12-13T22:15:37+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "SquareRootOfNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Square Root of an Integer",
+      "date_solved": "2026-12-13",
+      "commit_timestamp": "2026-12-13T23:05:42+05:30",
+      "commit_message": "uploaded SquareRootOfNumber",
+      "file_path": "DSAprogress/SquareRootOfNumber.java"
     }
   ]
 }
