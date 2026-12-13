@@ -1,6 +1,6 @@
 {
   "total_solved": 170,
-  "last_updated": "2026-12-12T23:52:51+05:30",
+  "last_updated": "2026-12-13T20:59:05+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1488,15 +1488,6 @@
       "file_path": "DSAprogress/SelfDividingNumbers.java"
     },
     {
-      "class_name": "ReverseInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse Integer",
-      "date_solved": "2026-12-12",
-      "commit_timestamp": "2026-12-12T20:52:07+05:30",
-      "commit_message": "uploaded ReverseInteger",
-      "file_path": "DSAprogress/ReverseInteger.java"
-    },
-    {
       "class_name": "RomanToInteger",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Roman to Integer",
@@ -1531,6 +1522,15 @@
       "commit_timestamp": "2026-12-12T23:52:51+05:30",
       "commit_message": "uploaded SquareRootInteger",
       "file_path": "DSAprogress/SquareRootInteger.java"
+    },
+    {
+      "class_name": "ReverseInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Integer",
+      "date_solved": "2026-12-13",
+      "commit_timestamp": "2026-12-13T20:59:05+05:30",
+      "commit_message": "uploaded ReverseInteger",
+      "file_path": "DSAprogress/ReverseInteger.java"
     }
   ]
 }
