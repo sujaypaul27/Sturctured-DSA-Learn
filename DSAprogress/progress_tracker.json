@@ -1,6 +1,6 @@
 {
   "total_solved": 172,
-  "last_updated": "2026-12-13T23:05:42+05:30",
+  "last_updated": "2026-12-13T23:30:26+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1488,15 +1488,6 @@
       "file_path": "DSAprogress/PowerOfNumber.java"
     },
     {
-      "class_name": "TrailingZeroesInFactorial",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Factorial Trailing Zeroes",
-      "date_solved": "2026-12-12",
-      "commit_timestamp": "2026-12-12T22:49:12+05:30",
-      "commit_message": "uploaded TrailingZeroesInFactorial",
-      "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
-    },
-    {
       "class_name": "SquareRootInteger",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Sqrt(x) - Compute Integer Square Root",
@@ -1549,6 +1540,15 @@
       "commit_timestamp": "2026-12-13T23:05:42+05:30",
       "commit_message": "uploaded SquareRootOfNumber",
       "file_path": "DSAprogress/SquareRootOfNumber.java"
+    },
+    {
+      "class_name": "TrailingZeroesInFactorial",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Factorial Trailing Zeroes",
+      "date_solved": "2026-12-13",
+      "commit_timestamp": "2026-12-13T23:30:26+05:30",
+      "commit_message": "uploaded TrailingZeroesInFactorial",
+      "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
     }
   ]
 }
