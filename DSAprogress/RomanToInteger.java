@@ -13,14 +13,15 @@ public class RomanToInteger {
         map.put('M', 1000);
 
         int total = 0;
-        int n = s.length();
-        for (int i = 0; i < n; i++) {
-            int currentVal = map.get(s.charAt(i));
-            if (i + 1 < n && currentVal < map.get(s.charAt(i + 1))) {
-                total -= currentVal;
+        int prevValue = 0;
+        for (int i = s.length() - 1; i >= 0; i--) {
+            int currValue = map.get(s.charAt(i));
+            if (currValue < prevValue) {
+                total -= currValue;
             } else {
-                total += currentVal;
+                total += currValue;
             }
+            prevValue = currValue;
         }
         return total;
     }
