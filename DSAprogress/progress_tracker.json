@@ -1,6 +1,6 @@
 {
   "total_solved": 172,
-  "last_updated": "2026-12-13T23:30:26+05:30",
+  "last_updated": "2026-12-14T21:17:39+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1497,15 +1497,6 @@
       "file_path": "DSAprogress/SquareRootInteger.java"
     },
     {
-      "class_name": "ReverseInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse Integer",
-      "date_solved": "2026-12-13",
-      "commit_timestamp": "2026-12-13T20:59:05+05:30",
-      "commit_message": "uploaded ReverseInteger",
-      "file_path": "DSAprogress/ReverseInteger.java"
-    },
-    {
       "class_name": "PrimeFactorsOfNumber",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Prime Factorization of a Number",
@@ -1549,6 +1540,15 @@
       "commit_timestamp": "2026-12-13T23:30:26+05:30",
       "commit_message": "uploaded TrailingZeroesInFactorial",
       "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
+    },
+    {
+      "class_name": "ReverseInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Integer",
+      "date_solved": "2026-12-14",
+      "commit_timestamp": "2026-12-14T21:17:39+05:30",
+      "commit_message": "uploaded ReverseInteger",
+      "file_path": "DSAprogress/ReverseInteger.java"
     }
   ]
 }
