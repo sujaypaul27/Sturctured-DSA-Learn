@@ -3,7 +3,7 @@ import java.util.Arrays;
 import java.util.List;
 
 public class SieveOfEratosthenes {
-    public List<Integer> sieve(int n) {
+    public List<Integer> findPrimesUpTo(int n) {
         List<Integer> primes = new ArrayList<>();
         if (n < 2) {
             return primes;
@@ -15,8 +15,8 @@ public class SieveOfEratosthenes {
 
         for (int p = 2; p * p <= n; p++) {
             if (isPrime[p]) {
-                for (int i = p * p; i <= n; i += p) {
-                    isPrime[i] = false;
+                for (int multiple = p * p; multiple <= n; multiple += p) {
+                    isPrime[multiple] = false;
                 }
             }
         }

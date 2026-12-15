@@ -1,6 +1,6 @@
 {
   "total_solved": 172,
-  "last_updated": "2026-12-15T22:40:52+05:30",
+  "last_updated": "2026-12-15T23:26:01+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1353,15 +1353,6 @@
       "file_path": "DSAprogress/CheckPowerOfTwo.java"
     },
     {
-      "class_name": "SieveOfEratosthenes",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Sieve of Eratosthenes - Generate Primes up to N",
-      "date_solved": "2026-12-07",
-      "commit_timestamp": "2026-12-07T20:42:57+05:30",
-      "commit_message": "uploaded SieveOfEratosthenes",
-      "file_path": "DSAprogress/SieveOfEratosthenes.java"
-    },
-    {
       "class_name": "PalindromeNumber",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Palindrome Number - Check if Integer is Palindrome",
@@ -1549,6 +1540,15 @@
       "commit_timestamp": "2026-12-15T22:40:52+05:30",
       "commit_message": "uploaded PowerFunction",
       "file_path": "DSAprogress/PowerFunction.java"
+    },
+    {
+      "class_name": "SieveOfEratosthenes",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sieve of Eratosthenes - Prime Generator",
+      "date_solved": "2026-12-15",
+      "commit_timestamp": "2026-12-15T23:26:01+05:30",
+      "commit_message": "uploaded SieveOfEratosthenes",
+      "file_path": "DSAprogress/SieveOfEratosthenes.java"
     }
   ]
 }
