@@ -1,6 +1,6 @@
 {
   "total_solved": 172,
-  "last_updated": "2026-12-14T23:24:01+05:30",
+  "last_updated": "2026-12-15T21:08:50+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1398,15 +1398,6 @@
       "file_path": "DSAprogress/CheckPowerOfThree.java"
     },
     {
-      "class_name": "ReverseNumber",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse Integer",
-      "date_solved": "2026-12-10",
-      "commit_timestamp": "2026-12-10T20:47:39+05:30",
-      "commit_message": "uploaded ReverseNumber",
-      "file_path": "DSAprogress/ReverseNumber.java"
-    },
-    {
       "class_name": "PrimeFactors",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Find All Prime Factors of a Number",
@@ -1549,6 +1540,15 @@
       "commit_timestamp": "2026-12-14T23:24:01+05:30",
       "commit_message": "uploaded TrailingZeroesInFactorial",
       "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
+    },
+    {
+      "class_name": "ReverseNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Digits of an Integer",
+      "date_solved": "2026-12-15",
+      "commit_timestamp": "2026-12-15T21:08:50+05:30",
+      "commit_message": "uploaded ReverseNumber",
+      "file_path": "DSAprogress/ReverseNumber.java"
     }
   ]
 }
