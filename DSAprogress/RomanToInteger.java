@@ -15,13 +15,13 @@ public class RomanToInteger {
         int total = 0;
         int prevValue = 0;
         for (int i = s.length() - 1; i >= 0; i--) {
-            int currValue = map.get(s.charAt(i));
-            if (currValue < prevValue) {
-                total -= currValue;
+            int currentValue = map.get(s.charAt(i));
+            if (currentValue < prevValue) {
+                total -= currentValue;
             } else {
-                total += currValue;
+                total += currentValue;
             }
-            prevValue = currValue;
+            prevValue = currentValue;
         }
         return total;
     }
