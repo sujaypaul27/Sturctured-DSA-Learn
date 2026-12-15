@@ -1,6 +1,6 @@
 {
   "total_solved": 172,
-  "last_updated": "2026-12-15T22:15:57+05:30",
+  "last_updated": "2026-12-15T22:40:52+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1407,15 +1407,6 @@
       "file_path": "DSAprogress/PrimeFactors.java"
     },
     {
-      "class_name": "PowerFunction",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Implement Pow(x, n) - Fast Exponentiation",
-      "date_solved": "2026-12-10",
-      "commit_timestamp": "2026-12-10T22:41:45+05:30",
-      "commit_message": "uploaded PowerFunction",
-      "file_path": "DSAprogress/PowerFunction.java"
-    },
-    {
       "class_name": "SquareRoot",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Square Root of an Integer (Floor Value)",
@@ -1549,6 +1540,15 @@
       "commit_timestamp": "2026-12-15T22:15:57+05:30",
       "commit_message": "uploaded RomanToInteger",
       "file_path": "DSAprogress/RomanToInteger.java"
+    },
+    {
+      "class_name": "PowerFunction",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Implement Pow(x, n) - Fast Exponentiation",
+      "date_solved": "2026-12-15",
+      "commit_timestamp": "2026-12-15T22:40:52+05:30",
+      "commit_message": "uploaded PowerFunction",
+      "file_path": "DSAprogress/PowerFunction.java"
     }
   ]
 }
