@@ -1,6 +1,6 @@
 {
   "total_solved": 172,
-  "last_updated": "2026-12-16T21:33:50+05:30",
+  "last_updated": "2026-12-16T22:48:02+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1506,15 +1506,6 @@
       "file_path": "DSAprogress/PowXN.java"
     },
     {
-      "class_name": "TrailingZeroesInFactorial",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Count Trailing Zeroes in Factorial of a Number",
-      "date_solved": "2026-12-15",
-      "commit_timestamp": "2026-12-15T21:40:37+05:30",
-      "commit_message": "uploaded TrailingZeroesInFactorial",
-      "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
-    },
-    {
       "class_name": "PowerFunction",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Implement Pow(x, n) - Fast Exponentiation",
@@ -1549,6 +1540,15 @@
       "commit_timestamp": "2026-12-16T21:33:50+05:30",
       "commit_message": "uploaded RomanToInteger",
       "file_path": "DSAprogress/RomanToInteger.java"
+    },
+    {
+      "class_name": "TrailingZeroesInFactorial",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Factorial Trailing Zeroes - Count Zeroes at the End of Factorial",
+      "date_solved": "2026-12-16",
+      "commit_timestamp": "2026-12-16T22:48:02+05:30",
+      "commit_message": "uploaded TrailingZeroesInFactorial",
+      "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
     }
   ]
 }
