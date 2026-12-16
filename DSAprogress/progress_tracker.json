@@ -1,6 +1,6 @@
 {
   "total_solved": 172,
-  "last_updated": "2026-12-16T22:48:02+05:30",
+  "last_updated": "2026-12-16T23:33:22+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1506,15 +1506,6 @@
       "file_path": "DSAprogress/PowXN.java"
     },
     {
-      "class_name": "PowerFunction",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Implement Pow(x, n) - Fast Exponentiation",
-      "date_solved": "2026-12-15",
-      "commit_timestamp": "2026-12-15T22:40:52+05:30",
-      "commit_message": "uploaded PowerFunction",
-      "file_path": "DSAprogress/PowerFunction.java"
-    },
-    {
       "class_name": "SieveOfEratosthenes",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Sieve of Eratosthenes - Prime Generator",
@@ -1549,6 +1540,15 @@
       "commit_timestamp": "2026-12-16T22:48:02+05:30",
       "commit_message": "uploaded TrailingZeroesInFactorial",
       "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
+    },
+    {
+      "class_name": "PowerFunction",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Pow(x, n) - Implement Power Function",
+      "date_solved": "2026-12-16",
+      "commit_timestamp": "2026-12-16T23:33:22+05:30",
+      "commit_message": "uploaded PowerFunction",
+      "file_path": "DSAprogress/PowerFunction.java"
     }
   ]
 }
