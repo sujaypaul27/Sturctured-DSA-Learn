@@ -1,6 +1,6 @@
 {
-  "total_solved": 172,
-  "last_updated": "2026-12-17T22:12:29+05:30",
+  "total_solved": 173,
+  "last_updated": "2026-12-17T23:29:26+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1549,6 +1549,15 @@
       "commit_timestamp": "2026-12-17T22:12:29+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "FactorialTrailingZeroes",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Factorial Trailing Zeroes",
+      "date_solved": "2026-12-17",
+      "commit_timestamp": "2026-12-17T23:29:26+05:30",
+      "commit_message": "uploaded FactorialTrailingZeroes",
+      "file_path": "DSAprogress/FactorialTrailingZeroes.java"
     }
   ]
 }
