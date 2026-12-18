@@ -1,6 +1,6 @@
 {
   "total_solved": 173,
-  "last_updated": "2026-12-17T23:29:26+05:30",
+  "last_updated": "2026-12-18T20:43:43+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1524,15 +1524,6 @@
       "file_path": "DSAprogress/PowerFunction.java"
     },
     {
-      "class_name": "ReverseInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse Integer",
-      "date_solved": "2026-12-17",
-      "commit_timestamp": "2026-12-17T20:43:42+05:30",
-      "commit_message": "uploaded ReverseInteger",
-      "file_path": "DSAprogress/ReverseInteger.java"
-    },
-    {
       "class_name": "RomanToInteger",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Roman to Integer",
@@ -1558,6 +1549,15 @@
       "commit_timestamp": "2026-12-17T23:29:26+05:30",
       "commit_message": "uploaded FactorialTrailingZeroes",
       "file_path": "DSAprogress/FactorialTrailingZeroes.java"
+    },
+    {
+      "class_name": "ReverseInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Integer",
+      "date_solved": "2026-12-18",
+      "commit_timestamp": "2026-12-18T20:43:43+05:30",
+      "commit_message": "uploaded ReverseInteger",
+      "file_path": "DSAprogress/ReverseInteger.java"
     }
   ]
 }
