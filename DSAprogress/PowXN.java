@@ -5,15 +5,18 @@ public class PowXN {
             x = 1.0 / x;
             exp = -exp;
         }
+
         double result = 1.0;
         double currentProduct = x;
+
         while (exp > 0) {
-            if ((exp & 1) == 1) {
+            if ((exp % 2) == 1) {
                 result *= currentProduct;
             }
             currentProduct *= currentProduct;
-            exp >>= 1;
+            exp /= 2;
         }
+
         return result;
     }
 }
