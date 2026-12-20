@@ -1,6 +1,6 @@
 {
   "total_solved": 175,
-  "last_updated": "2026-12-20T21:39:21+05:30",
+  "last_updated": "2026-12-20T22:38:43+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1398,15 +1398,6 @@
       "file_path": "DSAprogress/PrimeFactors.java"
     },
     {
-      "class_name": "SquareRoot",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Square Root of an Integer (Floor Value)",
-      "date_solved": "2026-12-10",
-      "commit_timestamp": "2026-12-10T23:50:40+05:30",
-      "commit_message": "uploaded SquareRoot",
-      "file_path": "DSAprogress/SquareRoot.java"
-    },
-    {
       "class_name": "PalindromeNumberCheck",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Palindrome Number Check Without Extra Space",
@@ -1576,6 +1567,15 @@
       "commit_timestamp": "2026-12-20T21:39:21+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "SquareRoot",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Square Root - Integer Square Root using Binary Search",
+      "date_solved": "2026-12-20",
+      "commit_timestamp": "2026-12-20T22:38:43+05:30",
+      "commit_message": "uploaded SquareRoot",
+      "file_path": "DSAprogress/SquareRoot.java"
     }
   ]
 }
