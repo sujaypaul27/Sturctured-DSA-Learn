@@ -1,6 +1,6 @@
 {
-  "total_solved": 175,
-  "last_updated": "2026-12-20T22:38:43+05:30",
+  "total_solved": 176,
+  "last_updated": "2026-12-20T23:44:19+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1576,6 +1576,15 @@
       "commit_timestamp": "2026-12-20T22:38:43+05:30",
       "commit_message": "uploaded SquareRoot",
       "file_path": "DSAprogress/SquareRoot.java"
+    },
+    {
+      "class_name": "CheckPowerOfFour",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Check Power of Four - Bit Manipulation Check",
+      "date_solved": "2026-12-20",
+      "commit_timestamp": "2026-12-20T23:44:19+05:30",
+      "commit_message": "uploaded CheckPowerOfFour",
+      "file_path": "DSAprogress/CheckPowerOfFour.java"
     }
   ]
 }
