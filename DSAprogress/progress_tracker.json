@@ -1,6 +1,6 @@
 {
   "total_solved": 176,
-  "last_updated": "2026-12-21T21:17:31+05:30",
+  "last_updated": "2026-12-21T22:06:04+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1452,15 +1452,6 @@
       "file_path": "DSAprogress/PowerOfNumber.java"
     },
     {
-      "class_name": "SquareRootInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Sqrt(x) - Compute Integer Square Root",
-      "date_solved": "2026-12-12",
-      "commit_timestamp": "2026-12-12T23:52:51+05:30",
-      "commit_message": "uploaded SquareRootInteger",
-      "file_path": "DSAprogress/SquareRootInteger.java"
-    },
-    {
       "class_name": "PrimeFactorsOfNumber",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Prime Factorization of a Number",
@@ -1585,6 +1576,15 @@
       "commit_timestamp": "2026-12-21T21:17:31+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "SquareRootInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Square Root of an Integer - Compute Integer Part of Sqrt",
+      "date_solved": "2026-12-21",
+      "commit_timestamp": "2026-12-21T22:06:04+05:30",
+      "commit_message": "uploaded SquareRootInteger",
+      "file_path": "DSAprogress/SquareRootInteger.java"
     }
   ]
 }

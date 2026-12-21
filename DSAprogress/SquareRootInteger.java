@@ -8,10 +8,7 @@ public class SquareRootInteger {
         int ans = 0;
         while (left <= right) {
             int mid = left + (right - left) / 2;
-            long square = (long) mid * mid;
-            if (square == x) {
-                return mid;
-            } else if (square < x) {
+            if ((long) mid * mid <= x) {
                 ans = mid;
                 left = mid + 1;
             } else {
