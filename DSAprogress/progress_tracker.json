@@ -1,6 +1,6 @@
 {
-  "total_solved": 178,
-  "last_updated": "2026-12-21T23:06:02+05:30",
+  "total_solved": 179,
+  "last_updated": "2026-12-21T23:25:08+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1603,6 +1603,15 @@
       "commit_timestamp": "2026-12-21T23:06:02+05:30",
       "commit_message": "uploaded ExcelSheetColumnNumber",
       "file_path": "DSAprogress/ExcelSheetColumnNumber.java"
+    },
+    {
+      "class_name": "MissingNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Missing Number - Find the Missing Number in Range [0, n]",
+      "date_solved": "2026-12-21",
+      "commit_timestamp": "2026-12-21T23:25:08+05:30",
+      "commit_message": "uploaded MissingNumber",
+      "file_path": "DSAprogress/MissingNumber.java"
     }
   ]
 }
