@@ -1,6 +1,6 @@
 {
   "total_solved": 179,
-  "last_updated": "2026-12-22T22:05:53+05:30",
+  "last_updated": "2026-12-22T22:20:56+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1542,15 +1542,6 @@
       "file_path": "DSAprogress/SquareRootInt.java"
     },
     {
-      "class_name": "SquareRoot",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Square Root - Integer Square Root using Binary Search",
-      "date_solved": "2026-12-20",
-      "commit_timestamp": "2026-12-20T22:38:43+05:30",
-      "commit_message": "uploaded SquareRoot",
-      "file_path": "DSAprogress/SquareRoot.java"
-    },
-    {
       "class_name": "CheckPowerOfFour",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Check Power of Four - Bit Manipulation Check",
@@ -1612,6 +1603,15 @@
       "commit_timestamp": "2026-12-22T22:05:53+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "SquareRoot",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Square Root of an Integer - Find Floor of Sqrt(x)",
+      "date_solved": "2026-12-22",
+      "commit_timestamp": "2026-12-22T22:20:56+05:30",
+      "commit_message": "uploaded SquareRoot",
+      "file_path": "DSAprogress/SquareRoot.java"
     }
   ]
 }
