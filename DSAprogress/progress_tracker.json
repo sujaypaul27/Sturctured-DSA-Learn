@@ -1,6 +1,6 @@
 {
   "total_solved": 179,
-  "last_updated": "2026-12-23T23:00:49+05:30",
+  "last_updated": "2026-12-23T23:14:27+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1524,15 +1524,6 @@
       "file_path": "DSAprogress/CheckPowerOfFour.java"
     },
     {
-      "class_name": "SquareRootInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Square Root of an Integer - Compute Integer Part of Sqrt",
-      "date_solved": "2026-12-21",
-      "commit_timestamp": "2026-12-21T22:06:04+05:30",
-      "commit_message": "uploaded SquareRootInteger",
-      "file_path": "DSAprogress/SquareRootInteger.java"
-    },
-    {
       "class_name": "UglyNumber",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Ugly Number - Check if Prime Factors are Limited to 2, 3, and 5",
@@ -1612,6 +1603,15 @@
       "commit_timestamp": "2026-12-23T23:00:49+05:30",
       "commit_message": "uploaded ValidPerfectSquare",
       "file_path": "DSAprogress/ValidPerfectSquare.java"
+    },
+    {
+      "class_name": "SquareRootInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sqrt(x) - Integer Square Root Using Binary Search",
+      "date_solved": "2026-12-23",
+      "commit_timestamp": "2026-12-23T23:14:27+05:30",
+      "commit_message": "uploaded SquareRootInteger",
+      "file_path": "DSAprogress/SquareRootInteger.java"
     }
   ]
 }
