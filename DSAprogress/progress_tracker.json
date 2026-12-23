@@ -1,6 +1,6 @@
 {
   "total_solved": 179,
-  "last_updated": "2026-12-23T21:28:29+05:30",
+  "last_updated": "2026-12-23T22:16:43+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1569,15 +1569,6 @@
       "file_path": "DSAprogress/MissingNumber.java"
     },
     {
-      "class_name": "PowXN",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Pow(x, n) - Implement Power Function",
-      "date_solved": "2026-12-22",
-      "commit_timestamp": "2026-12-22T22:05:53+05:30",
-      "commit_message": "uploaded PowXN",
-      "file_path": "DSAprogress/PowXN.java"
-    },
-    {
       "class_name": "SquareRoot",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Square Root of an Integer - Find Floor of Sqrt(x)",
@@ -1612,6 +1603,15 @@
       "commit_timestamp": "2026-12-23T21:28:29+05:30",
       "commit_message": "uploaded SieveOfEratosthenes",
       "file_path": "DSAprogress/SieveOfEratosthenes.java"
+    },
+    {
+      "class_name": "PowXN",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Pow(x, n) - Implement Binary Exponentiation",
+      "date_solved": "2026-12-23",
+      "commit_timestamp": "2026-12-23T22:16:43+05:30",
+      "commit_message": "uploaded PowXN",
+      "file_path": "DSAprogress/PowXN.java"
     }
   ]
 }
