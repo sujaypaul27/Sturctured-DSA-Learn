@@ -1,6 +1,6 @@
 {
   "total_solved": 179,
-  "last_updated": "2026-12-23T22:16:43+05:30",
+  "last_updated": "2026-12-23T23:00:49+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1281,15 +1281,6 @@
       "file_path": "DSAprogress/HappyNumber.java"
     },
     {
-      "class_name": "ValidPerfectSquare",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Valid Perfect Square - Check if Number is Perfect Square",
-      "date_solved": "2026-12-01",
-      "commit_timestamp": "2026-12-01T23:03:33+05:30",
-      "commit_message": "uploaded ValidPerfectSquare",
-      "file_path": "DSAprogress/ValidPerfectSquare.java"
-    },
-    {
       "class_name": "CountPrimes",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Count Primes using Sieve of Eratosthenes",
@@ -1612,6 +1603,15 @@
       "commit_timestamp": "2026-12-23T22:16:43+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "ValidPerfectSquare",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Valid Perfect Square - Check Square Without Built-in Sqrt",
+      "date_solved": "2026-12-23",
+      "commit_timestamp": "2026-12-23T23:00:49+05:30",
+      "commit_message": "uploaded ValidPerfectSquare",
+      "file_path": "DSAprogress/ValidPerfectSquare.java"
     }
   ]
 }
