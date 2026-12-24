@@ -1,6 +1,6 @@
 {
   "total_solved": 181,
-  "last_updated": "2026-12-24T23:16:26+05:30",
+  "last_updated": "2026-12-24T23:51:55+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -478,15 +478,6 @@
       "commit_timestamp": "2026-11-06T21:16:52+05:30",
       "commit_message": "feat: solve RotateString with test cases (Strings)",
       "file_path": "DSAprogress/RotateString.java"
-    },
-    {
-      "class_name": "IntegerToRoman",
-      "topic": "Strings",
-      "problem_title": "Integer to Roman - Greedy Decomposition",
-      "date_solved": "2026-11-06",
-      "commit_timestamp": "2026-11-06T22:43:27+05:30",
-      "commit_message": "feat: solve IntegerToRoman with test cases (Strings)",
-      "file_path": "DSAprogress/IntegerToRoman.java"
     },
     {
       "class_name": "StringCompression",
@@ -1630,6 +1621,15 @@
       "commit_timestamp": "2026-12-24T23:16:26+05:30",
       "commit_message": "uploaded RomanToInteger",
       "file_path": "DSAprogress/RomanToInteger.java"
+    },
+    {
+      "class_name": "IntegerToRoman",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Integer to Roman",
+      "date_solved": "2026-12-24",
+      "commit_timestamp": "2026-12-24T23:51:55+05:30",
+      "commit_message": "uploaded IntegerToRoman",
+      "file_path": "DSAprogress/IntegerToRoman.java"
     }
   ]
 }
