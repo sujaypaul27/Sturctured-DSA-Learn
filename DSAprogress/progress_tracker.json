@@ -1,6 +1,6 @@
 {
   "total_solved": 179,
-  "last_updated": "2026-12-23T23:14:27+05:30",
+  "last_updated": "2026-12-24T20:59:18+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1569,15 +1569,6 @@
       "file_path": "DSAprogress/RomanToInteger.java"
     },
     {
-      "class_name": "ReverseInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse Integer - Handle 32-bit Integer Overflow",
-      "date_solved": "2026-12-23",
-      "commit_timestamp": "2026-12-23T21:03:23+05:30",
-      "commit_message": "uploaded ReverseInteger",
-      "file_path": "DSAprogress/ReverseInteger.java"
-    },
-    {
       "class_name": "SieveOfEratosthenes",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Sieve of Eratosthenes - Find All Primes up to N",
@@ -1612,6 +1603,15 @@
       "commit_timestamp": "2026-12-23T23:14:27+05:30",
       "commit_message": "uploaded SquareRootInteger",
       "file_path": "DSAprogress/SquareRootInteger.java"
+    },
+    {
+      "class_name": "ReverseInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Integer",
+      "date_solved": "2026-12-24",
+      "commit_timestamp": "2026-12-24T20:59:18+05:30",
+      "commit_message": "uploaded ReverseInteger",
+      "file_path": "DSAprogress/ReverseInteger.java"
     }
   ]
 }
