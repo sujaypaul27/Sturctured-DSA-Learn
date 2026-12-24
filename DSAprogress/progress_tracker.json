@@ -1,6 +1,6 @@
 {
-  "total_solved": 180,
-  "last_updated": "2026-12-24T21:58:04+05:30",
+  "total_solved": 181,
+  "last_updated": "2026-12-24T22:29:43+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1621,6 +1621,15 @@
       "commit_timestamp": "2026-12-24T21:58:04+05:30",
       "commit_message": "uploaded SqrtX",
       "file_path": "DSAprogress/SqrtX.java"
+    },
+    {
+      "class_name": "ExcelSheetColumnTitle",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Excel Sheet Column Title",
+      "date_solved": "2026-12-24",
+      "commit_timestamp": "2026-12-24T22:29:43+05:30",
+      "commit_message": "uploaded ExcelSheetColumnTitle",
+      "file_path": "DSAprogress/ExcelSheetColumnTitle.java"
     }
   ]
 }
