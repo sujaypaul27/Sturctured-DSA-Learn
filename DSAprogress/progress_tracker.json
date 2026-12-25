@@ -1,6 +1,6 @@
 {
-  "total_solved": 181,
-  "last_updated": "2026-12-25T21:45:59+05:30",
+  "total_solved": 182,
+  "last_updated": "2026-12-25T22:18:03+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1630,6 +1630,15 @@
       "commit_timestamp": "2026-12-25T21:45:59+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "SqrtInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Square Root of an Integer - Binary Search Method",
+      "date_solved": "2026-12-25",
+      "commit_timestamp": "2026-12-25T22:18:03+05:30",
+      "commit_message": "uploaded SqrtInteger",
+      "file_path": "DSAprogress/SqrtInteger.java"
     }
   ]
 }
