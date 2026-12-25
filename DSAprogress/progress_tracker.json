@@ -1,6 +1,6 @@
 {
   "total_solved": 182,
-  "last_updated": "2026-12-25T22:18:03+05:30",
+  "last_updated": "2026-12-25T23:07:07+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1551,15 +1551,6 @@
       "file_path": "DSAprogress/SquareRoot.java"
     },
     {
-      "class_name": "SieveOfEratosthenes",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Sieve of Eratosthenes - Find All Primes up to N",
-      "date_solved": "2026-12-23",
-      "commit_timestamp": "2026-12-23T21:28:29+05:30",
-      "commit_message": "uploaded SieveOfEratosthenes",
-      "file_path": "DSAprogress/SieveOfEratosthenes.java"
-    },
-    {
       "class_name": "ValidPerfectSquare",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Valid Perfect Square - Check Square Without Built-in Sqrt",
@@ -1639,6 +1630,15 @@
       "commit_timestamp": "2026-12-25T22:18:03+05:30",
       "commit_message": "uploaded SqrtInteger",
       "file_path": "DSAprogress/SqrtInteger.java"
+    },
+    {
+      "class_name": "SieveOfEratosthenes",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sieve of Eratosthenes - Generate Primes Up to N",
+      "date_solved": "2026-12-25",
+      "commit_timestamp": "2026-12-25T23:07:07+05:30",
+      "commit_message": "uploaded SieveOfEratosthenes",
+      "file_path": "DSAprogress/SieveOfEratosthenes.java"
     }
   ]
 }
