@@ -1,6 +1,6 @@
 {
   "total_solved": 181,
-  "last_updated": "2026-12-25T21:05:08+05:30",
+  "last_updated": "2026-12-25T21:45:59+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1578,15 +1578,6 @@
       "file_path": "DSAprogress/SquareRootInteger.java"
     },
     {
-      "class_name": "PowXN",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Pow(x, n) - Implement Power Function",
-      "date_solved": "2026-12-24",
-      "commit_timestamp": "2026-12-24T21:28:16+05:30",
-      "commit_message": "uploaded PowXN",
-      "file_path": "DSAprogress/PowXN.java"
-    },
-    {
       "class_name": "SqrtX",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Sqrt(x) - Integer Square Root",
@@ -1630,6 +1621,15 @@
       "commit_timestamp": "2026-12-25T21:05:08+05:30",
       "commit_message": "uploaded ReverseInteger",
       "file_path": "DSAprogress/ReverseInteger.java"
+    },
+    {
+      "class_name": "PowXN",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Pow(x, n) - Implement Fast Exponentiation",
+      "date_solved": "2026-12-25",
+      "commit_timestamp": "2026-12-25T21:45:59+05:30",
+      "commit_message": "uploaded PowXN",
+      "file_path": "DSAprogress/PowXN.java"
     }
   ]
 }
