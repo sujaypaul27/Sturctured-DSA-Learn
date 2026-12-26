@@ -1,6 +1,6 @@
 {
   "total_solved": 183,
-  "last_updated": "2026-12-25T23:46:45+05:30",
+  "last_updated": "2026-12-26T21:04:27+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1605,15 +1605,6 @@
       "file_path": "DSAprogress/IntegerToRoman.java"
     },
     {
-      "class_name": "ReverseInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse Integer - Handle 32-Bit Signed Overflow",
-      "date_solved": "2026-12-25",
-      "commit_timestamp": "2026-12-25T21:05:08+05:30",
-      "commit_message": "uploaded ReverseInteger",
-      "file_path": "DSAprogress/ReverseInteger.java"
-    },
-    {
       "class_name": "PowXN",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Pow(x, n) - Implement Fast Exponentiation",
@@ -1648,6 +1639,15 @@
       "commit_timestamp": "2026-12-25T23:46:45+05:30",
       "commit_message": "uploaded CheckUglyNumber",
       "file_path": "DSAprogress/CheckUglyNumber.java"
+    },
+    {
+      "class_name": "ReverseInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Integer - Reverse 32-bit Signed Integer with Overflow Check",
+      "date_solved": "2026-12-26",
+      "commit_timestamp": "2026-12-26T21:04:27+05:30",
+      "commit_message": "uploaded ReverseInteger",
+      "file_path": "DSAprogress/ReverseInteger.java"
     }
   ]
 }
