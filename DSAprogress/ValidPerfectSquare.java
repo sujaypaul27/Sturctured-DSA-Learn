@@ -3,23 +3,19 @@ public class ValidPerfectSquare {
         if (num < 1) {
             return false;
         }
-
-        long low = 1;
-        long high = num;
-
-        while (low <= high) {
-            long mid = low + (high - low) / 2;
+        long left = 1;
+        long right = num;
+        while (left <= right) {
+            long mid = left + (right - left) / 2;
             long square = mid * mid;
-
             if (square == num) {
                 return true;
             } else if (square < num) {
-                low = mid + 1;
+                left = mid + 1;
             } else {
-                high = mid - 1;
+                right = mid - 1;
             }
         }
-
         return false;
     }
 }

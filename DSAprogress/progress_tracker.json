@@ -1,6 +1,6 @@
 {
   "total_solved": 183,
-  "last_updated": "2026-12-26T22:39:30+05:30",
+  "last_updated": "2026-12-26T23:47:41+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1533,15 +1533,6 @@
       "file_path": "DSAprogress/MissingNumber.java"
     },
     {
-      "class_name": "ValidPerfectSquare",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Valid Perfect Square - Check Square Without Built-in Sqrt",
-      "date_solved": "2026-12-23",
-      "commit_timestamp": "2026-12-23T23:00:49+05:30",
-      "commit_message": "uploaded ValidPerfectSquare",
-      "file_path": "DSAprogress/ValidPerfectSquare.java"
-    },
-    {
       "class_name": "SquareRootInteger",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Sqrt(x) - Integer Square Root Using Binary Search",
@@ -1648,6 +1639,15 @@
       "commit_timestamp": "2026-12-26T22:39:30+05:30",
       "commit_message": "uploaded PowerFunction",
       "file_path": "DSAprogress/PowerFunction.java"
+    },
+    {
+      "class_name": "ValidPerfectSquare",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Valid Perfect Square - Determine if an Integer is a Square of an Integer",
+      "date_solved": "2026-12-26",
+      "commit_timestamp": "2026-12-26T23:47:41+05:30",
+      "commit_message": "uploaded ValidPerfectSquare",
+      "file_path": "DSAprogress/ValidPerfectSquare.java"
     }
   ]
 }
