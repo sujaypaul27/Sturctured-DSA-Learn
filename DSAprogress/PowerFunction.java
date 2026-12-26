@@ -6,12 +6,11 @@ public class PowerFunction {
             exp = -exp;
         }
         double result = 1.0;
-        double currentProduct = x;
         while (exp > 0) {
             if ((exp & 1) == 1) {
-                result *= currentProduct;
+                result *= x;
             }
-            currentProduct *= currentProduct;
+            x *= x;
             exp >>= 1;
         }
         return result;

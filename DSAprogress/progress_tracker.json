@@ -1,6 +1,6 @@
 {
   "total_solved": 183,
-  "last_updated": "2026-12-26T21:37:57+05:30",
+  "last_updated": "2026-12-26T22:39:30+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1470,15 +1470,6 @@
       "file_path": "DSAprogress/TrailingZeroesInFactorial.java"
     },
     {
-      "class_name": "PowerFunction",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Pow(x, n) - Implement Power Function",
-      "date_solved": "2026-12-16",
-      "commit_timestamp": "2026-12-16T23:33:22+05:30",
-      "commit_message": "uploaded PowerFunction",
-      "file_path": "DSAprogress/PowerFunction.java"
-    },
-    {
       "class_name": "FactorialTrailingZeroes",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Factorial Trailing Zeroes",
@@ -1648,6 +1639,15 @@
       "commit_timestamp": "2026-12-26T21:37:57+05:30",
       "commit_message": "uploaded SquareRoot",
       "file_path": "DSAprogress/SquareRoot.java"
+    },
+    {
+      "class_name": "PowerFunction",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Pow(x, n) - Implement Exponentiation by Squaring",
+      "date_solved": "2026-12-26",
+      "commit_timestamp": "2026-12-26T22:39:30+05:30",
+      "commit_message": "uploaded PowerFunction",
+      "file_path": "DSAprogress/PowerFunction.java"
     }
   ]
 }
