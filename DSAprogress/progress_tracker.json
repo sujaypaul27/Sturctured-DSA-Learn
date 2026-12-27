@@ -1,6 +1,6 @@
 {
   "total_solved": 183,
-  "last_updated": "2026-12-27T21:54:40+05:30",
+  "last_updated": "2026-12-27T22:35:16+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1587,15 +1587,6 @@
       "file_path": "DSAprogress/SqrtInteger.java"
     },
     {
-      "class_name": "SieveOfEratosthenes",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Sieve of Eratosthenes - Generate Primes Up to N",
-      "date_solved": "2026-12-25",
-      "commit_timestamp": "2026-12-25T23:07:07+05:30",
-      "commit_message": "uploaded SieveOfEratosthenes",
-      "file_path": "DSAprogress/SieveOfEratosthenes.java"
-    },
-    {
       "class_name": "CheckUglyNumber",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Ugly Number - Check if Number has Prime Factors 2, 3, or 5 Only",
@@ -1648,6 +1639,15 @@
       "commit_timestamp": "2026-12-27T21:54:40+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "SieveOfEratosthenes",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sieve of Eratosthenes",
+      "date_solved": "2026-12-27",
+      "commit_timestamp": "2026-12-27T22:35:16+05:30",
+      "commit_message": "uploaded SieveOfEratosthenes",
+      "file_path": "DSAprogress/SieveOfEratosthenes.java"
     }
   ]
 }
