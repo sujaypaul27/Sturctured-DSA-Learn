@@ -1,6 +1,6 @@
 {
   "total_solved": 183,
-  "last_updated": "2026-12-27T20:57:25+05:30",
+  "last_updated": "2026-12-27T21:18:02+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1614,15 +1614,6 @@
       "file_path": "DSAprogress/CheckUglyNumber.java"
     },
     {
-      "class_name": "SquareRoot",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Square Root - Compute Integer Square Root of x",
-      "date_solved": "2026-12-26",
-      "commit_timestamp": "2026-12-26T21:37:57+05:30",
-      "commit_message": "uploaded SquareRoot",
-      "file_path": "DSAprogress/SquareRoot.java"
-    },
-    {
       "class_name": "PowerFunction",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Pow(x, n) - Implement Exponentiation by Squaring",
@@ -1648,6 +1639,15 @@
       "commit_timestamp": "2026-12-27T20:57:25+05:30",
       "commit_message": "uploaded ReverseInteger",
       "file_path": "DSAprogress/ReverseInteger.java"
+    },
+    {
+      "class_name": "SquareRoot",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Square Root of an Integer",
+      "date_solved": "2026-12-27",
+      "commit_timestamp": "2026-12-27T21:18:02+05:30",
+      "commit_message": "uploaded SquareRoot",
+      "file_path": "DSAprogress/SquareRoot.java"
     }
   ]
 }
