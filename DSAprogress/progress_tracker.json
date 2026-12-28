@@ -1,6 +1,6 @@
 {
-  "total_solved": 183,
-  "last_updated": "2026-12-28T20:47:44+05:30",
+  "total_solved": 184,
+  "last_updated": "2026-12-28T21:19:39+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1648,6 +1648,15 @@
       "commit_timestamp": "2026-12-28T20:47:44+05:30",
       "commit_message": "uploaded ReverseInteger",
       "file_path": "DSAprogress/ReverseInteger.java"
+    },
+    {
+      "class_name": "IntegerSquareRoot",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sqrt(x) - Compute Integer Square Root",
+      "date_solved": "2026-12-28",
+      "commit_timestamp": "2026-12-28T21:19:39+05:30",
+      "commit_message": "uploaded IntegerSquareRoot",
+      "file_path": "DSAprogress/IntegerSquareRoot.java"
     }
   ]
 }
