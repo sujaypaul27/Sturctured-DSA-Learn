@@ -1,6 +1,6 @@
 {
   "total_solved": 184,
-  "last_updated": "2026-12-28T21:19:39+05:30",
+  "last_updated": "2026-12-28T22:09:10+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1605,15 +1605,6 @@
       "file_path": "DSAprogress/SquareRoot.java"
     },
     {
-      "class_name": "PowXN",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Power of a Number (Pow(x, n))",
-      "date_solved": "2026-12-27",
-      "commit_timestamp": "2026-12-27T21:54:40+05:30",
-      "commit_message": "uploaded PowXN",
-      "file_path": "DSAprogress/PowXN.java"
-    },
-    {
       "class_name": "SieveOfEratosthenes",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Sieve of Eratosthenes",
@@ -1657,6 +1648,15 @@
       "commit_timestamp": "2026-12-28T21:19:39+05:30",
       "commit_message": "uploaded IntegerSquareRoot",
       "file_path": "DSAprogress/IntegerSquareRoot.java"
+    },
+    {
+      "class_name": "PowXN",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Pow(x, n) - Implement Power Function",
+      "date_solved": "2026-12-28",
+      "commit_timestamp": "2026-12-28T22:09:10+05:30",
+      "commit_message": "uploaded PowXN",
+      "file_path": "DSAprogress/PowXN.java"
     }
   ]
 }
