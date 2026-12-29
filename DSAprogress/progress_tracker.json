@@ -1,6 +1,6 @@
 {
   "total_solved": 185,
-  "last_updated": "2026-12-29T21:58:39+05:30",
+  "last_updated": "2026-12-29T22:27:07+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1605,15 +1605,6 @@
       "file_path": "DSAprogress/IntegerSquareRoot.java"
     },
     {
-      "class_name": "PowXN",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Pow(x, n) - Implement Power Function",
-      "date_solved": "2026-12-28",
-      "commit_timestamp": "2026-12-28T22:09:10+05:30",
-      "commit_message": "uploaded PowXN",
-      "file_path": "DSAprogress/PowXN.java"
-    },
-    {
       "class_name": "AddDigits",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Add Digits - Digital Root of a Number",
@@ -1666,6 +1657,15 @@
       "commit_timestamp": "2026-12-29T21:58:39+05:30",
       "commit_message": "uploaded IntegerToRoman",
       "file_path": "DSAprogress/IntegerToRoman.java"
+    },
+    {
+      "class_name": "PowXN",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Pow(x, n) - Implement Fast Exponentiation",
+      "date_solved": "2026-12-29",
+      "commit_timestamp": "2026-12-29T22:27:07+05:30",
+      "commit_message": "uploaded PowXN",
+      "file_path": "DSAprogress/PowXN.java"
     }
   ]
 }

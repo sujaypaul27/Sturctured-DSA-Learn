@@ -1,18 +1,20 @@
+package sujay.math;
+
 public class PowXN {
     public double myPow(double x, int n) {
         long exp = n;
         if (exp < 0) {
-            x = 1 / x;
+            x = 1.0 / x;
             exp = -exp;
         }
         double result = 1.0;
-        double current = x;
+        double currentProduct = x;
         while (exp > 0) {
-            if ((exp % 2) == 1) {
-                result *= current;
+            if ((exp & 1) == 1) {
+                result *= currentProduct;
             }
-            current *= current;
-            exp /= 2;
+            currentProduct *= currentProduct;
+            exp >>= 1;
         }
         return result;
     }
