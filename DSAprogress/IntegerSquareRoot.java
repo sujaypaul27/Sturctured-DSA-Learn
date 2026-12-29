@@ -1,16 +1,23 @@
+package sujay.math;
+
 public class IntegerSquareRoot {
     public int mySqrt(int x) {
-        if (x == 0 || x == 1) {
+        if (x < 2) {
             return x;
         }
-        int low = 1, high = x, ans = 0;
-        while (low <= high) {
-            int mid = low + (high - low) / 2;
-            if ((long) mid * mid <= x) {
-                ans = mid;
-                low = mid + 1;
+        long left = 1;
+        long right = x / 2;
+        int ans = 0;
+        while (left <= right) {
+            long mid = left + (right - left) / 2;
+            long square = mid * mid;
+            if (square == x) {
+                return (int) mid;
+            } else if (square < x) {
+                ans = (int) mid;
+                left = mid + 1;
             } else {
-                high = mid - 1;
+                right = mid - 1;
             }
         }
         return ans;

@@ -1,6 +1,6 @@
 {
   "total_solved": 185,
-  "last_updated": "2026-12-29T22:27:07+05:30",
+  "last_updated": "2026-12-29T23:07:31+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1596,15 +1596,6 @@
       "file_path": "DSAprogress/SieveOfEratosthenes.java"
     },
     {
-      "class_name": "IntegerSquareRoot",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Sqrt(x) - Compute Integer Square Root",
-      "date_solved": "2026-12-28",
-      "commit_timestamp": "2026-12-28T21:19:39+05:30",
-      "commit_message": "uploaded IntegerSquareRoot",
-      "file_path": "DSAprogress/IntegerSquareRoot.java"
-    },
-    {
       "class_name": "AddDigits",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Add Digits - Digital Root of a Number",
@@ -1666,6 +1657,15 @@
       "commit_timestamp": "2026-12-29T22:27:07+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "IntegerSquareRoot",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Integer Square Root - Compute Floor Square Root",
+      "date_solved": "2026-12-29",
+      "commit_timestamp": "2026-12-29T23:07:31+05:30",
+      "commit_message": "uploaded IntegerSquareRoot",
+      "file_path": "DSAprogress/IntegerSquareRoot.java"
     }
   ]
 }
