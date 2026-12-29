@@ -1,6 +1,6 @@
 {
   "total_solved": 185,
-  "last_updated": "2026-12-29T23:07:31+05:30",
+  "last_updated": "2026-12-29T23:39:25+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1605,15 +1605,6 @@
       "file_path": "DSAprogress/AddDigits.java"
     },
     {
-      "class_name": "ValidPerfectSquare",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Valid Perfect Square - Check If a Number is a Square",
-      "date_solved": "2026-12-28",
-      "commit_timestamp": "2026-12-28T22:53:34+05:30",
-      "commit_message": "uploaded ValidPerfectSquare",
-      "file_path": "DSAprogress/ValidPerfectSquare.java"
-    },
-    {
       "class_name": "PrimeFactorization",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Prime Factorization - Find All Prime Factors of a Number",
@@ -1666,6 +1657,15 @@
       "commit_timestamp": "2026-12-29T23:07:31+05:30",
       "commit_message": "uploaded IntegerSquareRoot",
       "file_path": "DSAprogress/IntegerSquareRoot.java"
+    },
+    {
+      "class_name": "ValidPerfectSquare",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Valid Perfect Square - Determine if Number is a Perfect Square",
+      "date_solved": "2026-12-29",
+      "commit_timestamp": "2026-12-29T23:39:25+05:30",
+      "commit_message": "uploaded ValidPerfectSquare",
+      "file_path": "DSAprogress/ValidPerfectSquare.java"
     }
   ]
 }

@@ -1,18 +1,21 @@
+package sujay.math;
+
 public class ValidPerfectSquare {
     public boolean isPerfectSquare(int num) {
         if (num < 1) {
             return false;
         }
-        long low = 1, high = num;
-        while (low <= high) {
-            long mid = low + (high - low) / 2;
-            long sq = mid * mid;
-            if (sq == num) {
+        long left = 1;
+        long right = num;
+        while (left <= right) {
+            long mid = left + (right - left) / 2;
+            long square = mid * mid;
+            if (square == num) {
                 return true;
-            } else if (sq < num) {
-                low = mid + 1;
+            } else if (square < num) {
+                left = mid + 1;
             } else {
-                high = mid - 1;
+                right = mid - 1;
             }
         }
         return false;
