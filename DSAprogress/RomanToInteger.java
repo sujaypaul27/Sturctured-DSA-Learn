@@ -1,27 +1,28 @@
+package sujay.math;
+
 import java.util.HashMap;
 import java.util.Map;
 
 public class RomanToInteger {
     public int romanToInt(String s) {
-        Map<Character, Integer> romanMap = new HashMap<>();
-        romanMap.put('I', 1);
-        romanMap.put('V', 5);
-        romanMap.put('X', 10);
-        romanMap.put('L', 50);
-        romanMap.put('C', 100);
-        romanMap.put('D', 500);
-        romanMap.put('M', 1000);
+        Map<Character, Integer> map = new HashMap<>();
+        map.put('I', 1);
+        map.put('V', 5);
+        map.put('X', 10);
+        map.put('L', 50);
+        map.put('C', 100);
+        map.put('D', 500);
+        map.put('M', 1000);
 
         int total = 0;
-        int prevValue = 0;
-        for (int i = s.length() - 1; i >= 0; i--) {
-            int currentValue = romanMap.get(s.charAt(i));
-            if (currentValue < prevValue) {
-                total -= currentValue;
+        int n = s.length();
+        for (int i = 0; i < n; i++) {
+            int current = map.get(s.charAt(i));
+            if (i < n - 1 && current < map.get(s.charAt(i + 1))) {
+                total -= current;
             } else {
-                total += currentValue;
+                total += current;
             }
-            prevValue = currentValue;
         }
         return total;
     }
