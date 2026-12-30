@@ -1,6 +1,6 @@
 {
   "total_solved": 185,
-  "last_updated": "2026-12-30T21:52:46+05:30",
+  "last_updated": "2026-12-30T22:20:23+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1533,15 +1533,6 @@
       "file_path": "DSAprogress/SquareRootInteger.java"
     },
     {
-      "class_name": "SqrtX",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Sqrt(x) - Integer Square Root",
-      "date_solved": "2026-12-24",
-      "commit_timestamp": "2026-12-24T21:58:04+05:30",
-      "commit_message": "uploaded SqrtX",
-      "file_path": "DSAprogress/SqrtX.java"
-    },
-    {
       "class_name": "ExcelSheetColumnTitle",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Excel Sheet Column Title",
@@ -1666,6 +1657,15 @@
       "commit_timestamp": "2026-12-30T21:52:46+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "SqrtX",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sqrt(x) - Integer Square Root",
+      "date_solved": "2026-12-30",
+      "commit_timestamp": "2026-12-30T22:20:23+05:30",
+      "commit_message": "uploaded SqrtX",
+      "file_path": "DSAprogress/SqrtX.java"
     }
   ]
 }
