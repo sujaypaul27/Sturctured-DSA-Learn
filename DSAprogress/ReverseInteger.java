@@ -1,5 +1,3 @@
-package sujay.math;
-
 public class ReverseInteger {
     public int reverse(int x) {
         int reversed = 0;
