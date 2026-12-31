@@ -1,6 +1,6 @@
 {
   "total_solved": 185,
-  "last_updated": "2026-12-31T21:59:50+05:30",
+  "last_updated": "2026-12-31T22:36:57+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1551,15 +1551,6 @@
       "file_path": "DSAprogress/SquareRoot.java"
     },
     {
-      "class_name": "SieveOfEratosthenes",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Sieve of Eratosthenes",
-      "date_solved": "2026-12-27",
-      "commit_timestamp": "2026-12-27T22:35:16+05:30",
-      "commit_message": "uploaded SieveOfEratosthenes",
-      "file_path": "DSAprogress/SieveOfEratosthenes.java"
-    },
-    {
       "class_name": "AddDigits",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Add Digits - Digital Root of a Number",
@@ -1666,6 +1657,15 @@
       "commit_timestamp": "2026-12-31T21:59:50+05:30",
       "commit_message": "uploaded SquareRootInteger",
       "file_path": "DSAprogress/SquareRootInteger.java"
+    },
+    {
+      "class_name": "SieveOfEratosthenes",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sieve of Eratosthenes - Prime Generation",
+      "date_solved": "2026-12-31",
+      "commit_timestamp": "2026-12-31T22:36:57+05:30",
+      "commit_message": "uploaded SieveOfEratosthenes",
+      "file_path": "DSAprogress/SieveOfEratosthenes.java"
     }
   ]
 }
