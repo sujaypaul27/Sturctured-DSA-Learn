@@ -1,6 +1,6 @@
 {
   "total_solved": 185,
-  "last_updated": "2026-12-31T21:16:42+05:30",
+  "last_updated": "2026-12-31T21:59:50+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1506,15 +1506,6 @@
       "file_path": "DSAprogress/MissingNumber.java"
     },
     {
-      "class_name": "SquareRootInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Sqrt(x) - Integer Square Root Using Binary Search",
-      "date_solved": "2026-12-23",
-      "commit_timestamp": "2026-12-23T23:14:27+05:30",
-      "commit_message": "uploaded SquareRootInteger",
-      "file_path": "DSAprogress/SquareRootInteger.java"
-    },
-    {
       "class_name": "ExcelSheetColumnTitle",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Excel Sheet Column Title",
@@ -1666,6 +1657,15 @@
       "commit_timestamp": "2026-12-31T21:16:42+05:30",
       "commit_message": "uploaded PowerOfNumber",
       "file_path": "DSAprogress/PowerOfNumber.java"
+    },
+    {
+      "class_name": "SquareRootInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Sqrt(x) - Integer Square Root",
+      "date_solved": "2026-12-31",
+      "commit_timestamp": "2026-12-31T21:59:50+05:30",
+      "commit_message": "uploaded SquareRootInteger",
+      "file_path": "DSAprogress/SquareRootInteger.java"
     }
   ]
 }
