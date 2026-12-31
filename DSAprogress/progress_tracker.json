@@ -1,6 +1,6 @@
 {
   "total_solved": 185,
-  "last_updated": "2026-12-31T20:46:01+05:30",
+  "last_updated": "2026-12-31T21:16:42+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1407,15 +1407,6 @@
       "file_path": "DSAprogress/SelfDividingNumbers.java"
     },
     {
-      "class_name": "PowerOfNumber",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Pow(x, n) - Implement Power Function",
-      "date_solved": "2026-12-12",
-      "commit_timestamp": "2026-12-12T22:06:07+05:30",
-      "commit_message": "uploaded PowerOfNumber",
-      "file_path": "DSAprogress/PowerOfNumber.java"
-    },
-    {
       "class_name": "PrimeFactorsOfNumber",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Prime Factorization of a Number",
@@ -1666,6 +1657,15 @@
       "commit_timestamp": "2026-12-31T20:46:01+05:30",
       "commit_message": "uploaded ReverseInteger",
       "file_path": "DSAprogress/ReverseInteger.java"
+    },
+    {
+      "class_name": "PowerOfNumber",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Pow(x, n) - Calculate Power of a Number",
+      "date_solved": "2026-12-31",
+      "commit_timestamp": "2026-12-31T21:16:42+05:30",
+      "commit_message": "uploaded PowerOfNumber",
+      "file_path": "DSAprogress/PowerOfNumber.java"
     }
   ]
 }
