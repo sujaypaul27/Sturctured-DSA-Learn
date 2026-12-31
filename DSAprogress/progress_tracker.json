@@ -1,6 +1,6 @@
 {
   "total_solved": 185,
-  "last_updated": "2026-12-30T23:43:56+05:30",
+  "last_updated": "2026-12-31T20:46:01+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1632,15 +1632,6 @@
       "file_path": "DSAprogress/ValidPerfectSquare.java"
     },
     {
-      "class_name": "ReverseInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse Integer",
-      "date_solved": "2026-12-30",
-      "commit_timestamp": "2026-12-30T20:59:03+05:30",
-      "commit_message": "uploaded ReverseInteger",
-      "file_path": "DSAprogress/ReverseInteger.java"
-    },
-    {
       "class_name": "PowXN",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Pow(x, n) - Implement Power Function",
@@ -1666,6 +1657,15 @@
       "commit_timestamp": "2026-12-30T23:43:56+05:30",
       "commit_message": "uploaded PrimeFactors",
       "file_path": "DSAprogress/PrimeFactors.java"
+    },
+    {
+      "class_name": "ReverseInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Integer",
+      "date_solved": "2026-12-31",
+      "commit_timestamp": "2026-12-31T20:46:01+05:30",
+      "commit_message": "uploaded ReverseInteger",
+      "file_path": "DSAprogress/ReverseInteger.java"
     }
   ]
 }
