@@ -1,6 +1,6 @@
 {
   "total_solved": 185,
-  "last_updated": "2026-12-31T23:28:58+05:30",
+  "last_updated": "2027-01-01T20:44:38+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1623,15 +1623,6 @@
       "file_path": "DSAprogress/SqrtX.java"
     },
     {
-      "class_name": "ReverseInteger",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Reverse Integer",
-      "date_solved": "2026-12-31",
-      "commit_timestamp": "2026-12-31T20:46:01+05:30",
-      "commit_message": "uploaded ReverseInteger",
-      "file_path": "DSAprogress/ReverseInteger.java"
-    },
-    {
       "class_name": "PowerOfNumber",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Pow(x, n) - Calculate Power of a Number",
@@ -1666,6 +1657,15 @@
       "commit_timestamp": "2026-12-31T23:28:58+05:30",
       "commit_message": "uploaded PrimeFactors",
       "file_path": "DSAprogress/PrimeFactors.java"
+    },
+    {
+      "class_name": "ReverseInteger",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Reverse Integer",
+      "date_solved": "2027-01-01",
+      "commit_timestamp": "2027-01-01T20:44:38+05:30",
+      "commit_message": "uploaded ReverseInteger",
+      "file_path": "DSAprogress/ReverseInteger.java"
     }
   ]
 }
