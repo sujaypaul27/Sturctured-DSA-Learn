@@ -1,5 +1,3 @@
-import java.util.*;
-
 public class SumOfSquareNumbers {
     public boolean judgeSquareSum(int c) {
         long left = 0;

@@ -1,6 +1,6 @@
 {
   "total_solved": 185,
-  "last_updated": "2027-01-01T23:02:11+05:30",
+  "last_updated": "2027-01-01T23:45:42+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1389,15 +1389,6 @@
       "file_path": "DSAprogress/PowerOfFour.java"
     },
     {
-      "class_name": "SumOfSquareNumbers",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Sum of Square Numbers using Two Pointers",
-      "date_solved": "2026-12-11",
-      "commit_timestamp": "2026-12-11T23:10:36+05:30",
-      "commit_message": "uploaded SumOfSquareNumbers",
-      "file_path": "DSAprogress/SumOfSquareNumbers.java"
-    },
-    {
       "class_name": "SelfDividingNumbers",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Find All Self Dividing Numbers in Range",
@@ -1666,6 +1657,15 @@
       "commit_timestamp": "2027-01-01T23:02:11+05:30",
       "commit_message": "uploaded MissingNumber",
       "file_path": "DSAprogress/MissingNumber.java"
+    },
+    {
+      "class_name": "SumOfSquareNumbers",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Judge Sum of Square Numbers",
+      "date_solved": "2027-01-01",
+      "commit_timestamp": "2027-01-01T23:45:42+05:30",
+      "commit_message": "uploaded SumOfSquareNumbers",
+      "file_path": "DSAprogress/SumOfSquareNumbers.java"
     }
   ]
 }
