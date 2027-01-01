@@ -3,7 +3,6 @@ public class SquareRootInt {
         if (x < 2) {
             return x;
         }
-
         int left = 1;
         int right = x / 2;
         int ans = 0;
@@ -17,7 +16,6 @@ public class SquareRootInt {
                 right = mid - 1;
             }
         }
-
         return ans;
     }
 }

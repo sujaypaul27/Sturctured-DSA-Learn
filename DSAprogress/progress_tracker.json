@@ -1,6 +1,6 @@
 {
   "total_solved": 185,
-  "last_updated": "2027-01-01T21:58:53+05:30",
+  "last_updated": "2027-01-01T22:40:24+05:30",
   "solved_problems": [
     {
       "class_name": "SumOfNumbers",
@@ -1461,15 +1461,6 @@
       "file_path": "DSAprogress/AddBinary.java"
     },
     {
-      "class_name": "SquareRootInt",
-      "topic": "Basic Math & Number Logic",
-      "problem_title": "Square Root of an Integer",
-      "date_solved": "2026-12-19",
-      "commit_timestamp": "2026-12-19T22:48:32+05:30",
-      "commit_message": "uploaded SquareRootInt",
-      "file_path": "DSAprogress/SquareRootInt.java"
-    },
-    {
       "class_name": "CheckPowerOfFour",
       "topic": "Basic Math & Number Logic",
       "problem_title": "Check Power of Four - Bit Manipulation Check",
@@ -1666,6 +1657,15 @@
       "commit_timestamp": "2027-01-01T21:58:53+05:30",
       "commit_message": "uploaded PowXN",
       "file_path": "DSAprogress/PowXN.java"
+    },
+    {
+      "class_name": "SquareRootInt",
+      "topic": "Basic Math & Number Logic",
+      "problem_title": "Integer Square Root",
+      "date_solved": "2027-01-01",
+      "commit_timestamp": "2027-01-01T22:40:24+05:30",
+      "commit_message": "uploaded SquareRootInt",
+      "file_path": "DSAprogress/SquareRootInt.java"
     }
   ]
 }
