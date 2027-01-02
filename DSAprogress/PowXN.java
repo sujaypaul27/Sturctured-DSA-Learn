@@ -1,18 +1,18 @@
 public class PowXN {
     public double myPow(double x, int n) {
-        long power = n;
-        if (power < 0) {
+        long exp = n;
+        if (exp < 0) {
             x = 1.0 / x;
-            power = -power;
+            exp = -exp;
         }
         double result = 1.0;
-        double current = x;
-        while (power > 0) {
-            if ((power & 1) == 1) {
-                result *= current;
+        double currentProduct = x;
+        while (exp > 0) {
+            if ((exp % 2) == 1) {
+                result *= currentProduct;
             }
-            current *= current;
-            power >>= 1;
+            currentProduct *= currentProduct;
+            exp /= 2;
         }
         return result;
     }
